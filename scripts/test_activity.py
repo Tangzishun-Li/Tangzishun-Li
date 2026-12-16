@@ -62,9 +62,12 @@ class ActivityTests(unittest.TestCase):
         for name, content in images.items():
             root = ET.fromstring(content)
             self.assertNotIn("script", content.lower())
-            if "snake" in name:
-                self.assertEqual(len(root.findall('.//*[@class="dot"]')), 74)
-                self.assertEqual(len(root.findall('.//{*}animateMotion')), 6)
-                self.assertIn("prefers-reduced-motion", content)
-            else:
+            self.assertEqual(len(root.findall('.//*[@class="dot"]')), 74)
+            self.assertEqual(len(root.findall('.//{*}animateMotion')), 6)
+            self.assertIn("prefers-reduced-motion", content)
+            paper = root.find("./{*}g/{*}rect")
+            self.assertEqual(paper.get("fill"), "#171c22" if "-dark" in name else "#fbf5eb")
+            self.assertEqual(paper.get("width"), root.get("width"))
+            self.assertEqual(paper.get("height"), root.get("height"))
+            if name.startswith("stats"):
                 self.assertIn("Contributions 74", content)

@@ -9,21 +9,19 @@
 ### 活动轨迹
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/stats-small-dark.svg">
-  <source media="(max-width: 600px)" srcset="./profile/stats-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
-  <img width="100%" src="./profile/stats.svg" alt="GitHub 贡献总数、活跃天数、最长连续活跃天数和近 30 天的贡献走势">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="./profile/github-contribution-grid-snake.svg" alt="朱红色的贪吃蛇游过我的 GitHub 贡献日历，方格深浅表示当天贡献次数">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/stats-small-dark.svg?v=2">
+  <source media="(max-width: 600px)" srcset="./profile/stats-small.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/stats.svg?v=2">
+  <img width="100%" src="./profile/stats.svg?v=2" alt="朱红色的贪吃蛇游过我的 GitHub 贡献日历。上方依次是贡献次数、活跃天数、最长连续活跃天数和最近 30 天的贡献走势。">
 </picture>
 
 <details>
-  <summary>展开看 3D 贡献图和常用语言</summary>
+  <summary>展开看 3D 贡献图和常用语言（每日更新）</summary>
   <p align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg">
       <img width="100%" src="./profile-3d-contrib/profile-season.svg" alt="我的 3D 贡献图">
     </picture>
   </p>

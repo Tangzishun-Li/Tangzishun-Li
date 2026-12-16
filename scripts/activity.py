@@ -110,16 +110,17 @@ def metrics(days):
 # doesn't wash out the rest of the year.
 @dataclass(frozen=True)
 class Palette:
+    paper: str
     ink: str
     muted: str
     accent: str
     cells: tuple[str, ...]
 
 
-LIGHT = Palette("#292723", "#6a635d", "#bf4129",
-                ("#efede9", "#c0c5c1", "#859390", "#4a5e5d", "#233330"))
-DARK = Palette("#f0e8db", "#b9b1a7", "#ff8666",
-               ("#242930", "#475756", "#728886", "#a7b8b2", "#e1e5d9"))
+LIGHT = Palette("#fbf5eb", "#292723", "#655d52", "#b83c25",
+                ("#eae3d8", "#b7bdb6", "#80908a", "#4a5e5d", "#233330"))
+DARK = Palette("#171c22", "#f0e8db", "#c2b9ac", "#ff8666",
+               ("#2a3138", "#50615f", "#798f8d", "#a7b8b2", "#e1e5d9"))
 
 
 def intensity(n):
@@ -134,7 +135,7 @@ def svg(height, title, body, width=960):
             "\n".join(body) + "\n</g>\n</svg>\n")
 
 
-def stats(days, p, small=False):
+def summary(days, p, small):
     values = metrics(days)
     labels = ("Contributions", "Active days", "Longest streak", "Last 30 days")
     body = [
@@ -148,8 +149,9 @@ def stats(days, p, small=False):
         positions = [(12, 0), (258, 0), (12, 103), (258, 103)]
     for (x, y), value, label in zip(positions, values, labels):
         body.append(f'<g transform="translate(0 {y})">')
-        body.append(f'<text x="{x}" y="29" font-size="19" fill="{p.muted}">{label}</text>')
-        unit = (f'<tspan font-size="22" fill="{p.muted}"> days</tspan>'
+        body.append(f'<text x="{x}" y="29" font-size="20" fill="{p.muted}">{label}</text>')
+        suffix = "day" if value == 1 else "days"
+        unit = (f'<tspan font-size="22" fill="{p.muted}"> {suffix}</tspan>'
                 if label == "Longest streak" else "")
         color = p.accent if label == "Last 30 days" else p.ink
         size = 58 if value < 10000 else 45
@@ -171,8 +173,7 @@ def stats(days, p, small=False):
     description = ", ".join(f"{label} {v:,}" for label, v in zip(labels, values))
     if small:
         body.append('</g>')
-        return svg(205, description, body, width=512)
-    return svg(102, description, body)
+    return description, body
 
 
 def route(days):
@@ -200,16 +201,17 @@ def route(days):
     return path + [(x+i, y) for i in range(1, 9)]
 
 
-def snake(days, p):
+def snake(days, p, small=False):
     path = route(days)
     visits = {xy: i for i, xy in enumerate(path)}
     step = .154
     duration = (len(path)-1) * step
     offset = 11 * step
     cols = (len(days) + 6) // 7
-    pitch = min(18, 948 // cols)
+    pitch = min(18, 936 // (cols-1))
     left = (960 - (cols-1)*pitch) // 2
-    top = 39
+    top = 48 if small else 39
+    caption = 27 if small else 16
     body = [
         f'<style>.dot{{animation:eat {duration:.3f}s linear infinite}}'
         '@keyframes eat{0%,10%{opacity:0}16%,99.9%{opacity:1}}'
@@ -218,8 +220,8 @@ def snake(days, p):
     for i, day in enumerate(days):
         x, y = divmod(i, 7)
         cx, cy = left + pitch*x, top + pitch*y
-        if day.date.day == 1 and x < cols-1:
-            body.append(f'<text x="{cx-6}" y="17" fill="{p.muted}" font-size="15">'
+        if day.date.day == 1 and x < cols-1 and (not small or day.date.month % 2):
+            body.append(f'<text x="{cx-6}" y="{top-22}" fill="{p.muted}" font-size="{caption}">'
                         f'{day.date:%b}</text>')
         base = f'<rect x="{cx-7}" y="{cy-7}" width="14" height="14" rx="3"'
         body.append(f'{base} fill="{p.cells[0]}"/>')
@@ -245,19 +247,44 @@ def snake(days, p):
         body.append('</g>')
     body.append('</g>')
     span = f"{days[0].date:%d %b %Y} – {days[-1].date:%d %b %Y}"
-    body.append(f'<text x="12" y="186" fill="{p.muted}" font-size="16">{span}</text>')
-    for x, color, label in zip((604, 665, 733, 801, 875), p.cells, ("0", "1+", "5+", "20+", "100+")):
-        body.append(f'<rect x="{x}" y="173" width="14" height="14" rx="3" fill="{color}"/>'
-                    f'<text x="{x+21}" y="186" fill="{p.muted}" font-size="16">{label}</text>')
-    return svg(198, f"Tangzishun-Li · GitHub contributions · {span}", body)
+    bottom = 207 if small else 186
+    body.append(f'<text x="6" y="{bottom}" fill="{p.muted}" font-size="{caption}">{span}</text>')
+    legend = (518, 583, 658, 733, 835) if small else (629, 679, 740, 807, 886)
+    box = 21 if small else 14
+    for x, color, label in zip(legend, p.cells, ("0", "1+", "5+", "20+", "100+")):
+        body.append(f'<rect x="{x}" y="{bottom-box+1}" width="{box}" height="{box}" rx="3" fill="{color}"/>'
+                    f'<text x="{x+box+7}" y="{bottom}" fill="{p.muted}" font-size="{caption}">{label}</text>')
+    return span, body
+
+
+def artwork(days, p, *, small=False, standalone=False):
+    # The browser's OS theme and GitHub's selected theme can disagree.
+    # Draw the paper too, so labels have the same contrast on either page.
+    span, grid = snake(days, p, small)
+    title = f"Tangzishun-Li · GitHub · {span}"
+    width, height = (536, 352) if small else (1000, 330)
+    if standalone:
+        height = 228
+    body = [f'<rect width="{width}" height="{height}" rx="14" fill="{p.paper}"/>']
+    if not standalone:
+        description, stats = summary(days, p, small)
+        title += f" · {description}"
+        dx, y = (12, 215) if small else (20, 114)
+        body.extend([f'<g transform="translate({dx} 8)">', *stats, '</g>',
+                     f'<path d="M{dx+10} {y}H{width-dx-10}" stroke="{p.cells[1]}" opacity=".56"/>'])
+    transform = "translate(12 226) scale(.533333)" if small else "translate(20 126)"
+    if standalone:
+        transform = "translate(20 15)"
+    body.extend([f'<g transform="{transform}">', *grid, '</g>'])
+    return svg(height, title, body, width)
 
 
 def render(days):
     files = {}
     for suffix, palette in (("", LIGHT), ("-dark", DARK)):
-        files[f"stats{suffix}.svg"] = stats(days, palette)
-        files[f"stats-small{suffix}.svg"] = stats(days, palette, small=True)
-        files[f"github-contribution-grid-snake{suffix}.svg"] = snake(days, palette)
+        files[f"stats{suffix}.svg"] = artwork(days, palette)
+        files[f"stats-small{suffix}.svg"] = artwork(days, palette, small=True)
+        files[f"github-contribution-grid-snake{suffix}.svg"] = artwork(days, palette, standalone=True)
     for content in files.values():
         ET.fromstring(content)
     return files
