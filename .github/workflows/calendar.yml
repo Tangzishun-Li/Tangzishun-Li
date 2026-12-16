@@ -1,0 +1,40 @@
+name: Fetch public contribution calendar
+
+on:
+  push:
+    branches: [calendar-cache]
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    if: startsWith(github.event.head_commit.message, 'Request public calendar')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Fetch and check aggregate daily counts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api graphql -f query='
+            query {
+              user(login:"Tangzishun-Li") {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar |
+              {total: .totalContributions, days: [.weeks[].contributionDays[] | [.date, .contributionCount]]}' > calendar.json
+          jq -e '(.days | length) >= 365 and .total > 0 and ([.days[][1]] | add) == .total' calendar.json >/dev/null
+      - name: Return the requested calendar
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add calendar.json
+          git commit --allow-empty -m "Calendar for $GITHUB_SHA"
+          git push origin HEAD:refs/heads/calendar-cache
