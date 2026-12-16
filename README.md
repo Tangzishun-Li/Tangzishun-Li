@@ -17,16 +17,13 @@
 </picture>
 
 <details>
-  <summary>展开看 3D 贡献图和常用语言（每日更新）</summary>
+  <summary>展开看 3D 贡献图（每日更新）</summary>
   <p align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
       <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg">
       <img width="100%" src="./profile-3d-contrib/profile-season.svg" alt="我的 3D 贡献图">
     </picture>
-  </p>
-  <p align="center">
-    <img src="./profile/top-langs.svg" width="360" alt="公开仓库的语言分布">
   </p>
 </details>
 
