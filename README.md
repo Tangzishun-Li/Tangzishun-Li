@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/litz-macao.jpg" alt="Litz · 守拙。黑猫坐在岸边，看帆船驶过澳门的落日。">
+  <img width="100%" src="./assets/litz-macao.jpg?v=2" alt="Litz · 黑猫坐在岸边，看帆船驶过澳门的落日。">
 </p>
 
 <p align="center">
