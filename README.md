@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  你好，我是 <strong>Litz</strong>，在澳门科技大学读书。喜欢听歌、看书，也给自己写些日常用得上的小工具。
+  你好，我是 <strong>Litz</strong><br>
+  Hi, I'm <strong>Litz</strong>
 </p>
 
 ### 活动轨迹
@@ -15,17 +16,6 @@
   <source media="(prefers-color-scheme: light)" srcset="./profile/stats.svg?v=2">
   <img width="100%" src="./profile/stats.svg?v=2" alt="朱红色的贪吃蛇游过我的 GitHub 贡献日历。上方依次是贡献次数、活跃天数、最长连续活跃天数和最近 30 天的贡献走势。">
 </picture>
-
-<details>
-  <summary>展开看 3D 贡献图（每日更新）</summary>
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg">
-      <img width="100%" src="./profile-3d-contrib/profile-season.svg" alt="我的 3D 贡献图">
-    </picture>
-  </p>
-</details>
 
 ### 手边的项目
 
