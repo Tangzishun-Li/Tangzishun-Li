@@ -1,15 +1,25 @@
-
-    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#0D1117" xmlns="http://www.w3.org/2000/svg">
-    <style>
-    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FFFFFF }
-    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #888888 }
-    .gray { fill: #858585 }
-    </style>
-    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#0D1117" stroke="#FFFFFF"/>
-    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
-    <text data-testid="message" x="25" y="55" class="text small">
-      <tspan x="25" dy="18">Resource not accessible by integration</tspan>
-      <tspan x="25" dy="18" class="gray">OK</tspan>
-    </text>
-    </svg>
-  
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="102" viewBox="0 0 960 102" role="img" aria-labelledby="title">
+<title id="title">Contributions 6,062, Active days 121, Longest streak 17, Last 30 days 314</title>
+<g font-family="Arial, Helvetica, sans-serif">
+<defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#bf4129" stop-opacity=".24"/><stop offset="1" stop-color="#bf4129" stop-opacity=".015"/></linearGradient></defs>
+<g transform="translate(0 0)">
+<text x="12" y="29" font-size="19" fill="#6a635d">Contributions</text>
+<text x="11" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#292723">6,062</text>
+</g>
+<g transform="translate(0 0)">
+<text x="259" y="29" font-size="19" fill="#6a635d">Active days</text>
+<text x="258" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#292723">121</text>
+</g>
+<g transform="translate(0 0)">
+<text x="474" y="29" font-size="19" fill="#6a635d">Longest streak</text>
+<text x="473" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#292723">17<tspan font-size="22" fill="#6a635d"> days</tspan></text>
+</g>
+<g transform="translate(0 0)">
+<text x="705" y="29" font-size="19" fill="#6a635d">Last 30 days</text>
+<text x="704" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#bf4129">314</text>
+</g>
+<path d="M823.0,83.8 827.3,85.0 831.6,85.0 835.9,84.6 840.2,85.0 844.6,85.0 848.9,85.0 853.2,85.0 857.5,84.6 861.8,83.8 866.1,79.2 870.4,85.0 874.7,85.0 879.0,85.0 883.3,85.0 887.7,84.2 892.0,83.8 896.3,85.0 900.6,85.0 904.9,83.8 909.2,84.6 913.5,84.6 917.8,85.0 922.1,84.6 926.4,84.6 930.8,80.0 935.1,78.0 939.4,71.8 943.7,53.6 948.0,26.0 V90 H823 Z" fill="url(#wash)"/>
+<path d="M823.0,83.8 827.3,85.0 831.6,85.0 835.9,84.6 840.2,85.0 844.6,85.0 848.9,85.0 853.2,85.0 857.5,84.6 861.8,83.8 866.1,79.2 870.4,85.0 874.7,85.0 879.0,85.0 883.3,85.0 887.7,84.2 892.0,83.8 896.3,85.0 900.6,85.0 904.9,83.8 909.2,84.6 913.5,84.6 917.8,85.0 922.1,84.6 926.4,84.6 930.8,80.0 935.1,78.0 939.4,71.8 943.7,53.6 948.0,26.0" stroke="#bf4129" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="948" cy="26.0" r="4" fill="#bf4129"/>
+</g>
+</svg>
