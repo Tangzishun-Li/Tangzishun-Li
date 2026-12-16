@@ -1,1 +1,40 @@
-name: Update language card\n\non:\n  schedule:\n    - cron: "0 3 * * *"\n  workflow_dispatch:\n\npermissions:\n  contents: write\n\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5\n\n      # scripts/activity.py owns the stats and snake images.\n      - name: Generate top languages card\n        uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be # v1\n        with:\n          card: top-langs\n          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=888888\n          path: profile/top-langs.svg\n          token: ${{ secrets.GITHUB_TOKEN }}\n\n      - name: Verify and publish the language card only\n        run: |\n          python3 - <<'PY'\n          import xml.etree.ElementTree as ET\n          root = ET.parse("profile/top-langs.svg").getroot()\n          if not root.findall(".//*[@data-testid='lang-name']"):\n              raise SystemExit("Invalid language card, keeping the previous version")\n          PY\n          git config user.name "github-actions[bot]"\n          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"\n          git add -- profile/top-langs.svg\n          if git diff --cached --quiet; then exit 0; fi\n          git commit -m "Refresh language card" -- profile/top-langs.svg\n          git pull --rebase origin main\n          git push origin HEAD:main\n
+name: Update language card
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+
+      # scripts/activity.py owns the stats and snake images.
+      - name: Generate top languages card
+        uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be # v1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=888888
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Verify and publish the language card only
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("profile/top-langs.svg").getroot()
+          if not root.findall(".//*[@data-testid='lang-name']"):
+              raise SystemExit("Invalid language card, keeping the previous version")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- profile/top-langs.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh language card" -- profile/top-langs.svg
+          git pull --rebase origin main
+          git push origin HEAD:main
