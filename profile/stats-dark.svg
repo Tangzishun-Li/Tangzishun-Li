@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title">
-<title id="title">Tangzishun-Li · GitHub · 14 Dec 2025 – 19 Dec 2026 · Contributions 6,272, Active days 124, Longest streak 17, Last 30 days 521</title>
+<title id="title">Tangzishun-Li · GitHub · 21 Dec 2025 – 20 Dec 2026 · Contributions 6,384, Active days 125, Longest streak 17, Last 30 days 632</title>
 <g font-family="Arial, Helvetica, sans-serif">
 <rect width="1000" height="330" rx="14" fill="#171c22"/>
 <g transform="translate(20 8)">
 <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#ff8666" stop-opacity=".24"/><stop offset="1" stop-color="#ff8666" stop-opacity=".015"/></linearGradient></defs>
 <g transform="translate(0 0)">
 <text x="12" y="29" font-size="20" fill="#c2b9ac">Contributions</text>
-<text x="11" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#f0e8db">6,272</text>
+<text x="11" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#f0e8db">6,384</text>
 </g>
 <g transform="translate(0 0)">
 <text x="259" y="29" font-size="20" fill="#c2b9ac">Active days</text>
-<text x="258" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#f0e8db">124</text>
+<text x="258" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#f0e8db">125</text>
 </g>
 <g transform="translate(0 0)">
 <text x="474" y="29" font-size="20" fill="#c2b9ac">Longest streak</text>
@@ -18,15 +18,15 @@
 </g>
 <g transform="translate(0 0)">
 <text x="705" y="29" font-size="20" fill="#c2b9ac">Last 30 days</text>
-<text x="704" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#ff8666">521</text>
+<text x="704" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#ff8666">632</text>
 </g>
-<path d="M823.0,84.7 827.3,85.0 831.6,85.0 835.9,85.0 840.2,85.0 844.6,84.7 848.9,84.1 853.2,80.6 857.5,85.0 861.8,85.0 866.1,85.0 870.4,85.0 874.7,84.4 879.0,84.1 883.3,85.0 887.7,85.0 892.0,84.1 896.3,84.7 900.6,84.7 904.9,85.0 909.2,84.7 913.5,84.7 917.8,81.2 922.1,79.7 926.4,75.0 930.8,61.1 935.1,26.0 939.4,41.1 943.7,84.7 948.0,77.5 V90 H823 Z" fill="url(#wash)"/>
-<path d="M823.0,84.7 827.3,85.0 831.6,85.0 835.9,85.0 840.2,85.0 844.6,84.7 848.9,84.1 853.2,80.6 857.5,85.0 861.8,85.0 866.1,85.0 870.4,85.0 874.7,84.4 879.0,84.1 883.3,85.0 887.7,85.0 892.0,84.1 896.3,84.7 900.6,84.7 904.9,85.0 909.2,84.7 913.5,84.7 917.8,81.2 922.1,79.7 926.4,75.0 930.8,61.1 935.1,26.0 939.4,41.1 943.7,84.7 948.0,77.5" stroke="#ff8666" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="948" cy="77.5" r="4" fill="#ff8666"/>
+<path d="M823.0,85.0 827.3,85.0 831.6,85.0 835.9,85.0 840.2,84.7 844.6,84.1 848.9,80.6 853.2,85.0 857.5,85.0 861.8,85.0 866.1,85.0 870.4,84.4 874.7,84.1 879.0,85.0 883.3,85.0 887.7,84.1 892.0,84.7 896.3,84.7 900.6,85.0 904.9,84.7 909.2,84.7 913.5,81.2 917.8,79.7 922.1,75.0 926.4,61.1 930.8,26.0 935.1,41.1 939.4,84.7 943.7,51.4 948.0,75.9 V90 H823 Z" fill="url(#wash)"/>
+<path d="M823.0,85.0 827.3,85.0 831.6,85.0 835.9,85.0 840.2,84.7 844.6,84.1 848.9,80.6 853.2,85.0 857.5,85.0 861.8,85.0 866.1,85.0 870.4,84.4 874.7,84.1 879.0,85.0 883.3,85.0 887.7,84.1 892.0,84.7 896.3,84.7 900.6,85.0 904.9,84.7 909.2,84.7 913.5,81.2 917.8,79.7 922.1,75.0 926.4,61.1 930.8,26.0 935.1,41.1 939.4,84.7 943.7,51.4 948.0,75.9" stroke="#ff8666" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="948" cy="75.9" r="4" fill="#ff8666"/>
 </g>
 <path d="M30 114H970" stroke="#50615f" opacity=".56"/>
 <g transform="translate(20 126)">
-<style>.dot{animation:eat 33.264s linear infinite}@keyframes eat{0%,10%{opacity:0}16%,99.9%{opacity:1}}@media(prefers-reduced-motion:reduce){.snake{display:none}.dot{animation:none}}</style>
+<style>.dot{animation:eat 34.188s linear infinite}@keyframes eat{0%,10%{opacity:0}16%,99.9%{opacity:1}}@media(prefers-reduced-motion:reduce){.snake{display:none}.dot{animation:none}}</style>
 <rect x="5" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="5" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="5" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -38,23 +38,23 @@
 <rect x="23" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="23" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="23" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="23" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:-0.770s"><title>2025-12-31 · 10</title></rect>
+<text x="24" y="17" fill="#c2b9ac" font-size="16">Jan</text>
 <rect x="23" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="23" y="104" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:-0.924s"><title>2026-01-01 · 9</title></rect>
 <rect x="23" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="23" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:-1.078s"><title>2026-01-02 · 1</title></rect>
 <rect x="23" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="23" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:-1.232s"><title>2026-01-03 · 4</title></rect>
 <rect x="41" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="41" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:-0.154s"><title>2026-01-04 · 1</title></rect>
 <rect x="41" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="41" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="41" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="41" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:-0.616s"><title>2025-12-31 · 10</title></rect>
-<text x="42" y="17" fill="#c2b9ac" font-size="16">Jan</text>
 <rect x="41" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="41" y="104" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:-0.770s"><title>2026-01-01 · 9</title></rect>
 <rect x="41" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="41" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:-0.924s"><title>2026-01-02 · 1</title></rect>
 <rect x="41" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="41" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:-1.078s"><title>2026-01-03 · 4</title></rect>
 <rect x="59" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="59" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:0.000s"><title>2026-01-04 · 1</title></rect>
 <rect x="59" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="59" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="59" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -72,140 +72,140 @@
 <rect x="95" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="95" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="95" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="95" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:0.770s"><title>2026-01-28 · 1</title></rect>
 <rect x="95" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="95" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="95" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<text x="114" y="17" fill="#c2b9ac" font-size="16">Feb</text>
 <rect x="113" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="113" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="113" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="113" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:1.386s"><title>2026-02-03 · 1</title></rect>
 <rect x="113" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="113" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:0.924s"><title>2026-01-28 · 1</title></rect>
+<rect x="113" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:1.232s"><title>2026-02-04 · 6</title></rect>
 <rect x="113" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="113" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:1.078s"><title>2026-02-05 · 2</title></rect>
 <rect x="113" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="113" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="132" y="17" fill="#c2b9ac" font-size="16">Feb</text>
 <rect x="131" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="131" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:1.848s"><title>2026-02-08 · 2</title></rect>
 <rect x="131" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="131" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:2.002s"><title>2026-02-09 · 13</title></rect>
 <rect x="131" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="131" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:1.540s"><title>2026-02-03 · 1</title></rect>
 <rect x="131" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="131" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:1.386s"><title>2026-02-04 · 6</title></rect>
+<rect x="131" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:2.310s"><title>2026-02-11 · 2</title></rect>
 <rect x="131" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="131" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:1.232s"><title>2026-02-05 · 2</title></rect>
 <rect x="131" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="131" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="131" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:2.772s"><title>2026-02-14 · 5</title></rect>
 <rect x="149" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="149" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:2.002s"><title>2026-02-08 · 2</title></rect>
 <rect x="149" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="149" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:2.156s"><title>2026-02-09 · 13</title></rect>
 <rect x="149" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="149" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="149" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:2.464s"><title>2026-02-11 · 2</title></rect>
 <rect x="149" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="149" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="149" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="149" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:2.926s"><title>2026-02-14 · 5</title></rect>
+<rect x="149" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:2.926s"><title>2026-02-21 · 8</title></rect>
 <rect x="167" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="167" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="167" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="167" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:3.696s"><title>2026-02-24 · 4</title></rect>
 <rect x="167" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="167" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:3.850s"><title>2026-02-25 · 1</title></rect>
 <rect x="167" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="167" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:4.004s"><title>2026-02-26 · 1</title></rect>
 <rect x="167" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="167" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="167" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:3.080s"><title>2026-02-21 · 8</title></rect>
+<text x="186" y="17" fill="#c2b9ac" font-size="16">Mar</text>
 <rect x="185" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="185" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="185" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="185" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:3.850s"><title>2026-02-24 · 4</title></rect>
 <rect x="185" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="185" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:4.004s"><title>2026-02-25 · 1</title></rect>
+<rect x="185" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:4.312s"><title>2026-03-04 · 1</title></rect>
 <rect x="185" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="185" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:4.158s"><title>2026-02-26 · 1</title></rect>
 <rect x="185" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="185" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="204" y="17" fill="#c2b9ac" font-size="16">Mar</text>
 <rect x="203" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="203" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="203" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="203" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:4.620s"><title>2026-03-10 · 9</title></rect>
 <rect x="203" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="203" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:4.466s"><title>2026-03-04 · 1</title></rect>
+<rect x="203" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:4.774s"><title>2026-03-11 · 9</title></rect>
 <rect x="203" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="203" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:4.928s"><title>2026-03-12 · 3</title></rect>
 <rect x="203" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="203" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.082s"><title>2026-03-13 · 1</title></rect>
 <rect x="203" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="221" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="221" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="221" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:6.160s"><title>2026-03-16 · 3</title></rect>
 <rect x="221" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="221" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:4.774s"><title>2026-03-10 · 9</title></rect>
 <rect x="221" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="221" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:4.928s"><title>2026-03-11 · 9</title></rect>
 <rect x="221" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="221" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.082s"><title>2026-03-12 · 3</title></rect>
+<rect x="221" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.698s"><title>2026-03-19 · 4</title></rect>
 <rect x="221" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="221" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.236s"><title>2026-03-13 · 1</title></rect>
+<rect x="221" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.544s"><title>2026-03-20 · 1</title></rect>
 <rect x="221" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="221" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.390s"><title>2026-03-21 · 3</title></rect>
 <rect x="239" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="239" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:6.468s"><title>2026-03-22 · 1</title></rect>
 <rect x="239" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="239" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:6.314s"><title>2026-03-16 · 3</title></rect>
+<rect x="239" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:6.622s"><title>2026-03-23 · 1</title></rect>
 <rect x="239" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="239" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="239" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="239" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.852s"><title>2026-03-19 · 4</title></rect>
+<rect x="239" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:7.084s"><title>2026-03-26 · 2</title></rect>
 <rect x="239" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="239" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.698s"><title>2026-03-20 · 1</title></rect>
 <rect x="239" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="239" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:5.544s"><title>2026-03-21 · 3</title></rect>
 <rect x="257" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="257" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:6.622s"><title>2026-03-22 · 1</title></rect>
 <rect x="257" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="257" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:6.776s"><title>2026-03-23 · 1</title></rect>
 <rect x="257" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<text x="258" y="17" fill="#c2b9ac" font-size="16">Apr</text>
 <rect x="257" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="257" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="257" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:7.238s"><title>2026-03-26 · 2</title></rect>
 <rect x="257" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="257" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="275" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="275" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="275" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="276" y="17" fill="#c2b9ac" font-size="16">Apr</text>
 <rect x="275" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="275" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:7.546s"><title>2026-04-08 · 3</title></rect>
 <rect x="275" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="275" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="275" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="293" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="293" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.470s"><title>2026-04-12 · 2</title></rect>
 <rect x="293" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="293" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.316s"><title>2026-04-13 · 1</title></rect>
 <rect x="293" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="293" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="293" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:7.700s"><title>2026-04-08 · 3</title></rect>
+<rect x="293" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.008s"><title>2026-04-15 · 1</title></rect>
 <rect x="293" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="293" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:7.854s"><title>2026-04-16 · 1</title></rect>
 <rect x="293" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="293" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="311" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="311" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.624s"><title>2026-04-12 · 2</title></rect>
+<rect x="311" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.624s"><title>2026-04-19 · 1</title></rect>
 <rect x="311" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="311" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.470s"><title>2026-04-13 · 1</title></rect>
 <rect x="311" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="311" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="311" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.162s"><title>2026-04-15 · 1</title></rect>
 <rect x="311" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="311" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.008s"><title>2026-04-16 · 1</title></rect>
 <rect x="311" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="311" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="329" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="329" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.778s"><title>2026-04-19 · 1</title></rect>
 <rect x="329" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="329" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:8.932s"><title>2026-04-27 · 1</title></rect>
 <rect x="329" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="329" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="329" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<text x="330" y="17" fill="#c2b9ac" font-size="16">May</text>
 <rect x="329" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="329" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="347" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="347" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="347" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:9.086s"><title>2026-04-27 · 1</title></rect>
 <rect x="347" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="347" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="347" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="348" y="17" fill="#c2b9ac" font-size="16">May</text>
 <rect x="347" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="347" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="365" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -213,55 +213,55 @@
 <rect x="365" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="365" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="365" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="365" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:9.702s"><title>2026-05-14 · 1</title></rect>
 <rect x="365" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="365" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:9.856s"><title>2026-05-15 · 2</title></rect>
 <rect x="365" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="383" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="383" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="383" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="383" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="383" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="383" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:9.856s"><title>2026-05-14 · 1</title></rect>
+<rect x="383" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:10.472s"><title>2026-05-21 · 1</title></rect>
 <rect x="383" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="383" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:10.010s"><title>2026-05-15 · 2</title></rect>
+<rect x="383" y="122" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:10.318s"><title>2026-05-22 · 9</title></rect>
 <rect x="383" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="383" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:10.164s"><title>2026-05-23 · 11</title></rect>
 <rect x="401" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="401" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:11.242s"><title>2026-05-24 · 7</title></rect>
 <rect x="401" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="401" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="401" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:11.550s"><title>2026-05-26 · 4</title></rect>
 <rect x="401" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="401" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="401" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:10.626s"><title>2026-05-21 · 1</title></rect>
 <rect x="401" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="401" y="122" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:10.472s"><title>2026-05-22 · 9</title></rect>
 <rect x="401" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="401" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:10.318s"><title>2026-05-23 · 11</title></rect>
 <rect x="419" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="419" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:11.396s"><title>2026-05-24 · 7</title></rect>
+<text x="420" y="17" fill="#c2b9ac" font-size="16">Jun</text>
 <rect x="419" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="419" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="419" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:11.704s"><title>2026-05-26 · 4</title></rect>
 <rect x="419" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="419" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="419" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="419" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:12.166s"><title>2026-06-05 · 3</title></rect>
 <rect x="419" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="437" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="438" y="17" fill="#c2b9ac" font-size="16">Jun</text>
 <rect x="437" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="437" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:12.936s"><title>2026-06-08 · 2</title></rect>
 <rect x="437" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="437" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="437" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="437" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="437" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:12.320s"><title>2026-06-05 · 3</title></rect>
 <rect x="437" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="455" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="455" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:13.244s"><title>2026-06-14 · 1</title></rect>
 <rect x="455" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="455" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:13.090s"><title>2026-06-08 · 2</title></rect>
 <rect x="455" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="455" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="455" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="455" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="455" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="473" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="473" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:13.398s"><title>2026-06-14 · 1</title></rect>
 <rect x="473" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="473" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="473" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -271,6 +271,7 @@
 <rect x="491" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="491" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="491" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<text x="492" y="17" fill="#c2b9ac" font-size="16">Jul</text>
 <rect x="491" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="491" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="491" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -278,7 +279,6 @@
 <rect x="509" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="509" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="509" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="510" y="17" fill="#c2b9ac" font-size="16">Jul</text>
 <rect x="509" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="509" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="509" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -296,84 +296,84 @@
 <rect x="545" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="545" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="545" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="545" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:14.784s"><title>2026-07-24 · 2</title></rect>
 <rect x="545" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="545" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:14.938s"><title>2026-07-25 · 1</title></rect>
 <rect x="563" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="563" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:16.016s"><title>2026-07-26 · 8</title></rect>
 <rect x="563" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="563" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:15.862s"><title>2026-07-27 · 15</title></rect>
 <rect x="563" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="563" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="563" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="563" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:15.400s"><title>2026-07-30 · 1</title></rect>
 <rect x="563" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="563" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:14.938s"><title>2026-07-24 · 2</title></rect>
+<rect x="563" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:15.246s"><title>2026-07-31 · 2</title></rect>
+<text x="564" y="17" fill="#c2b9ac" font-size="16">Aug</text>
 <rect x="563" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="563" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:15.092s"><title>2026-07-25 · 1</title></rect>
+<rect x="563" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:15.092s"><title>2026-08-01 · 1</title></rect>
 <rect x="581" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="581" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:16.170s"><title>2026-07-26 · 8</title></rect>
+<rect x="581" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:16.170s"><title>2026-08-02 · 1</title></rect>
 <rect x="581" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="581" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:16.016s"><title>2026-07-27 · 15</title></rect>
+<rect x="581" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:16.324s"><title>2026-08-03 · 3</title></rect>
 <rect x="581" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="581" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:16.478s"><title>2026-08-04 · 4</title></rect>
 <rect x="581" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="581" y="86" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:16.632s"><title>2026-08-05 · 34</title></rect>
 <rect x="581" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="581" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:15.554s"><title>2026-07-30 · 1</title></rect>
+<rect x="581" y="104" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:16.786s"><title>2026-08-06 · 14</title></rect>
 <rect x="581" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="581" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:15.400s"><title>2026-07-31 · 2</title></rect>
-<text x="582" y="17" fill="#c2b9ac" font-size="16">Aug</text>
+<rect x="581" y="122" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:16.940s"><title>2026-08-07 · 11</title></rect>
 <rect x="581" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="581" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:15.246s"><title>2026-08-01 · 1</title></rect>
+<rect x="581" y="140" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:17.094s"><title>2026-08-08 · 29</title></rect>
 <rect x="599" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="599" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:16.324s"><title>2026-08-02 · 1</title></rect>
+<rect x="599" y="32" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.172s"><title>2026-08-09 · 472</title></rect>
 <rect x="599" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="599" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:16.478s"><title>2026-08-03 · 3</title></rect>
+<rect x="599" y="50" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.018s"><title>2026-08-10 · 506</title></rect>
 <rect x="599" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="599" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:16.632s"><title>2026-08-04 · 4</title></rect>
+<rect x="599" y="68" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.864s"><title>2026-08-11 · 395</title></rect>
 <rect x="599" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="599" y="86" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:16.786s"><title>2026-08-05 · 34</title></rect>
+<rect x="599" y="86" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.710s"><title>2026-08-12 · 1,295</title></rect>
 <rect x="599" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="599" y="104" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:16.940s"><title>2026-08-06 · 14</title></rect>
+<rect x="599" y="104" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.556s"><title>2026-08-13 · 814</title></rect>
 <rect x="599" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="599" y="122" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:17.094s"><title>2026-08-07 · 11</title></rect>
+<rect x="599" y="122" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.402s"><title>2026-08-14 · 267</title></rect>
 <rect x="599" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="599" y="140" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:17.248s"><title>2026-08-08 · 29</title></rect>
+<rect x="599" y="140" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.248s"><title>2026-08-15 · 198</title></rect>
 <rect x="617" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="617" y="32" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.326s"><title>2026-08-09 · 472</title></rect>
 <rect x="617" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="617" y="50" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.172s"><title>2026-08-10 · 506</title></rect>
+<rect x="617" y="50" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:18.480s"><title>2026-08-17 · 33</title></rect>
 <rect x="617" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="617" y="68" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.018s"><title>2026-08-11 · 395</title></rect>
+<rect x="617" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:18.634s"><title>2026-08-18 · 9</title></rect>
 <rect x="617" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="617" y="86" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.864s"><title>2026-08-12 · 1,295</title></rect>
+<rect x="617" y="86" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.788s"><title>2026-08-19 · 185</title></rect>
 <rect x="617" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="617" y="104" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.710s"><title>2026-08-13 · 814</title></rect>
+<rect x="617" y="104" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.942s"><title>2026-08-20 · 159</title></rect>
 <rect x="617" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="617" y="122" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.556s"><title>2026-08-14 · 267</title></rect>
+<rect x="617" y="122" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:19.096s"><title>2026-08-21 · 115</title></rect>
 <rect x="617" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="617" y="140" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:17.402s"><title>2026-08-15 · 198</title></rect>
+<rect x="617" y="140" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:19.250s"><title>2026-08-22 · 146</title></rect>
 <rect x="635" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="635" y="32" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:20.328s"><title>2026-08-23 · 87</title></rect>
 <rect x="635" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="635" y="50" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:18.634s"><title>2026-08-17 · 33</title></rect>
+<rect x="635" y="50" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:20.174s"><title>2026-08-24 · 361</title></rect>
 <rect x="635" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="635" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:18.788s"><title>2026-08-18 · 9</title></rect>
+<rect x="635" y="68" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:20.020s"><title>2026-08-25 · 136</title></rect>
 <rect x="635" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="635" y="86" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:18.942s"><title>2026-08-19 · 185</title></rect>
+<rect x="635" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:19.866s"><title>2026-08-26 · 16</title></rect>
 <rect x="635" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="635" y="104" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:19.096s"><title>2026-08-20 · 159</title></rect>
 <rect x="635" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="635" y="122" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:19.250s"><title>2026-08-21 · 115</title></rect>
 <rect x="635" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="635" y="140" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:19.404s"><title>2026-08-22 · 146</title></rect>
 <rect x="653" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="653" y="32" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:20.482s"><title>2026-08-23 · 87</title></rect>
 <rect x="653" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="653" y="50" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:20.328s"><title>2026-08-24 · 361</title></rect>
+<text x="654" y="17" fill="#c2b9ac" font-size="16">Sep</text>
 <rect x="653" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="653" y="68" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:20.174s"><title>2026-08-25 · 136</title></rect>
 <rect x="653" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="653" y="86" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:20.020s"><title>2026-08-26 · 16</title></rect>
 <rect x="653" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="653" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="653" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="671" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="671" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="672" y="17" fill="#c2b9ac" font-size="16">Sep</text>
 <rect x="671" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="671" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="671" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -382,44 +382,45 @@
 <rect x="689" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="689" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="689" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="689" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:21.098s"><title>2026-09-15 · 2</title></rect>
 <rect x="689" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="689" y="86" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:21.252s"><title>2026-09-16 · 22</title></rect>
 <rect x="689" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="689" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:21.406s"><title>2026-09-17 · 2</title></rect>
 <rect x="689" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="689" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:21.560s"><title>2026-09-18 · 2</title></rect>
 <rect x="689" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="689" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:21.714s"><title>2026-09-19 · 15</title></rect>
 <rect x="707" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="707" y="32" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:22.792s"><title>2026-09-20 · 76</title></rect>
 <rect x="707" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="707" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:22.638s"><title>2026-09-21 · 15</title></rect>
 <rect x="707" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="707" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:21.252s"><title>2026-09-15 · 2</title></rect>
+<rect x="707" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:22.484s"><title>2026-09-22 · 5</title></rect>
 <rect x="707" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="707" y="86" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:21.406s"><title>2026-09-16 · 22</title></rect>
+<rect x="707" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.330s"><title>2026-09-23 · 1</title></rect>
 <rect x="707" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="707" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:21.560s"><title>2026-09-17 · 2</title></rect>
+<rect x="707" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.176s"><title>2026-09-24 · 2</title></rect>
 <rect x="707" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="707" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:21.714s"><title>2026-09-18 · 2</title></rect>
+<rect x="707" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.022s"><title>2026-09-25 · 2</title></rect>
 <rect x="707" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="707" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:21.868s"><title>2026-09-19 · 15</title></rect>
+<rect x="707" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:21.868s"><title>2026-09-26 · 3</title></rect>
 <rect x="725" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="725" y="32" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:22.946s"><title>2026-09-20 · 76</title></rect>
+<rect x="725" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.946s"><title>2026-09-27 · 1</title></rect>
 <rect x="725" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="725" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:22.792s"><title>2026-09-21 · 15</title></rect>
+<rect x="725" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:23.100s"><title>2026-09-28 · 6</title></rect>
 <rect x="725" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="725" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:22.638s"><title>2026-09-22 · 5</title></rect>
+<rect x="725" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:23.254s"><title>2026-09-29 · 4</title></rect>
 <rect x="725" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="725" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.484s"><title>2026-09-23 · 1</title></rect>
+<text x="726" y="17" fill="#c2b9ac" font-size="16">Oct</text>
 <rect x="725" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="725" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.330s"><title>2026-09-24 · 2</title></rect>
 <rect x="725" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="725" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.176s"><title>2026-09-25 · 2</title></rect>
 <rect x="725" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="725" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:22.022s"><title>2026-09-26 · 3</title></rect>
 <rect x="743" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="743" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:23.100s"><title>2026-09-27 · 1</title></rect>
 <rect x="743" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="743" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:23.254s"><title>2026-09-28 · 6</title></rect>
 <rect x="743" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="743" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:23.408s"><title>2026-09-29 · 4</title></rect>
 <rect x="743" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="744" y="17" fill="#c2b9ac" font-size="16">Oct</text>
+<rect x="743" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:23.562s"><title>2026-10-07 · 1</title></rect>
 <rect x="743" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="743" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="743" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
@@ -427,129 +428,123 @@
 <rect x="761" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="761" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="761" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="761" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:23.716s"><title>2026-10-07 · 1</title></rect>
 <rect x="761" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="761" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="761" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="779" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="779" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="779" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="779" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.024s"><title>2026-10-20 · 2</title></rect>
 <rect x="779" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="779" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:23.870s"><title>2026-10-21 · 4</title></rect>
 <rect x="779" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="779" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="779" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="797" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="797" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="797" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="797" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.178s"><title>2026-10-20 · 2</title></rect>
+<rect x="797" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:24.178s"><title>2026-10-27 · 8</title></rect>
 <rect x="797" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="797" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.024s"><title>2026-10-21 · 4</title></rect>
 <rect x="797" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="797" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="797" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<text x="816" y="17" fill="#c2b9ac" font-size="16">Nov</text>
 <rect x="815" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="815" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="815" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="815" y="68" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:24.332s"><title>2026-10-27 · 8</title></rect>
+<rect x="815" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.332s"><title>2026-11-03 · 3</title></rect>
 <rect x="815" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="815" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.486s"><title>2026-11-04 · 4</title></rect>
 <rect x="815" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="815" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.640s"><title>2026-11-05 · 2</title></rect>
 <rect x="815" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="815" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="834" y="17" fill="#c2b9ac" font-size="16">Nov</text>
 <rect x="833" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="833" y="32" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:26.026s"><title>2026-11-08 · 41</title></rect>
 <rect x="833" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="833" y="50" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:25.872s"><title>2026-11-09 · 29</title></rect>
 <rect x="833" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="833" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.486s"><title>2026-11-03 · 3</title></rect>
 <rect x="833" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="833" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.640s"><title>2026-11-04 · 4</title></rect>
 <rect x="833" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="833" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:24.794s"><title>2026-11-05 · 2</title></rect>
 <rect x="833" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="833" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="833" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:25.102s"><title>2026-11-14 · 2</title></rect>
 <rect x="851" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="851" y="32" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:26.180s"><title>2026-11-08 · 41</title></rect>
+<rect x="851" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:26.180s"><title>2026-11-15 · 5</title></rect>
 <rect x="851" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="851" y="50" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:26.026s"><title>2026-11-09 · 29</title></rect>
+<rect x="851" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:26.334s"><title>2026-11-16 · 9</title></rect>
 <rect x="851" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="851" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:26.488s"><title>2026-11-17 · 3</title></rect>
 <rect x="851" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="851" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="851" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="851" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:26.950s"><title>2026-11-20 · 1</title></rect>
 <rect x="851" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="851" y="140" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:25.256s"><title>2026-11-14 · 2</title></rect>
 <rect x="869" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="869" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:26.334s"><title>2026-11-15 · 5</title></rect>
 <rect x="869" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="869" y="50" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:26.488s"><title>2026-11-16 · 9</title></rect>
 <rect x="869" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="869" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:26.642s"><title>2026-11-17 · 3</title></rect>
 <rect x="869" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="869" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.412s"><title>2026-11-25 · 1</title></rect>
 <rect x="869" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="869" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.258s"><title>2026-11-26 · 3</title></rect>
 <rect x="869" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="869" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.104s"><title>2026-11-20 · 1</title></rect>
+<rect x="869" y="122" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:27.104s"><title>2026-11-27 · 14</title></rect>
 <rect x="869" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="887" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="887" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
+<text x="888" y="17" fill="#c2b9ac" font-size="16">Dec</text>
 <rect x="887" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="887" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="887" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.566s"><title>2026-11-25 · 1</title></rect>
+<rect x="887" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.566s"><title>2026-12-02 · 2</title></rect>
 <rect x="887" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="887" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.412s"><title>2026-11-26 · 3</title></rect>
+<rect x="887" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.720s"><title>2026-12-03 · 3</title></rect>
 <rect x="887" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="887" y="122" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:27.258s"><title>2026-11-27 · 14</title></rect>
 <rect x="887" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="905" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="905" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:29.106s"><title>2026-12-06 · 3</title></rect>
 <rect x="905" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<text x="906" y="17" fill="#c2b9ac" font-size="16">Dec</text>
+<rect x="905" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:28.952s"><title>2026-12-07 · 1</title></rect>
 <rect x="905" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="905" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:28.798s"><title>2026-12-08 · 1</title></rect>
 <rect x="905" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="905" y="86" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.720s"><title>2026-12-02 · 2</title></rect>
 <rect x="905" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="905" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:27.874s"><title>2026-12-03 · 3</title></rect>
+<rect x="905" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:28.490s"><title>2026-12-10 · 1</title></rect>
 <rect x="905" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="905" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:28.336s"><title>2026-12-11 · 1</title></rect>
 <rect x="905" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="905" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:28.182s"><title>2026-12-12 · 12</title></rect>
 <rect x="923" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="923" y="32" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:29.260s"><title>2026-12-06 · 3</title></rect>
+<rect x="923" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:29.260s"><title>2026-12-13 · 17</title></rect>
 <rect x="923" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="923" y="50" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:29.106s"><title>2026-12-07 · 1</title></rect>
+<rect x="923" y="50" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:29.414s"><title>2026-12-14 · 32</title></rect>
 <rect x="923" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="923" y="68" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:28.952s"><title>2026-12-08 · 1</title></rect>
+<rect x="923" y="68" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:29.568s"><title>2026-12-15 · 76</title></rect>
 <rect x="923" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="923" y="86" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:29.722s"><title>2026-12-16 · 188</title></rect>
 <rect x="923" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="923" y="104" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:28.644s"><title>2026-12-10 · 1</title></rect>
+<rect x="923" y="104" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:29.876s"><title>2026-12-17 · 140</title></rect>
 <rect x="923" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="923" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:28.490s"><title>2026-12-11 · 1</title></rect>
+<rect x="923" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:30.030s"><title>2026-12-18 · 1</title></rect>
 <rect x="923" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="923" y="140" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:28.336s"><title>2026-12-12 · 12</title></rect>
+<rect x="923" y="140" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:30.184s"><title>2026-12-19 · 107</title></rect>
 <rect x="941" y="32" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="941" y="32" width="14" height="14" rx="3" fill="#798f8d" class="dot" style="animation-delay:29.414s"><title>2026-12-13 · 17</title></rect>
-<rect x="941" y="50" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="941" y="50" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:29.568s"><title>2026-12-14 · 32</title></rect>
-<rect x="941" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="941" y="68" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:29.722s"><title>2026-12-15 · 76</title></rect>
-<rect x="941" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="941" y="86" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:29.876s"><title>2026-12-16 · 188</title></rect>
-<rect x="941" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="941" y="104" width="14" height="14" rx="3" fill="#e1e5d9" class="dot" style="animation-delay:30.030s"><title>2026-12-17 · 140</title></rect>
-<rect x="941" y="122" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="941" y="122" width="14" height="14" rx="3" fill="#50615f" class="dot" style="animation-delay:30.184s"><title>2026-12-18 · 1</title></rect>
-<rect x="941" y="140" width="14" height="14" rx="3" fill="#2a3138"/>
-<rect x="941" y="140" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:30.338s"><title>2026-12-19 · 24</title></rect>
+<rect x="941" y="32" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:31.262s"><title>2026-12-20 · 29</title></rect>
 <g class="snake" fill="#ff8666">
-<g opacity="0.51"><animateMotion dur="33.264s" begin="-0.924s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 48,147 48,129 48,111 48,93 48,75 48,57 48,39 66,39 84,39 102,39 120,39 120,57 120,75 120,93 120,111 138,111 138,93 138,75 138,57 138,39 156,39 156,57 156,75 156,93 156,111 156,129 156,147 174,147 174,129 174,111 174,93 174,75 192,75 192,93 192,111 210,111 210,93 210,75 228,75 228,93 228,111 228,129 228,147 246,147 246,129 246,111 246,93 246,75 246,57 246,39 264,39 264,57 264,75 264,93 264,111 282,111 282,93 300,93 300,111 318,111 318,93 318,75 318,57 318,39 336,39 354,39 354,57 372,57 390,57 390,75 390,93 390,111 390,129 390,147 408,147 408,129 408,111 408,93 408,75 408,57 408,39 426,39 426,57 426,75 444,75 444,93 444,111 444,129 462,129 462,111 462,93 462,75 462,57 462,39 480,39 498,39 516,39 534,39 552,39 570,39 570,57 570,75 570,93 570,111 570,129 570,147 588,147 588,129 588,111 588,93 588,75 588,57 588,39 606,39 606,57 606,75 606,93 606,111 606,129 606,147 624,147 624,129 624,111 624,93 624,75 624,57 624,39 642,39 642,57 642,75 642,93 642,111 642,129 642,147 660,147 660,129 660,111 660,93 660,75 660,57 660,39 678,39 696,39 714,39 714,57 714,75 714,93 714,111 714,129 714,147 732,147 732,129 732,111 732,93 732,75 732,57 732,39 750,39 750,57 750,75 768,75 768,93 786,93 804,93 804,75 822,75 840,75 840,93 840,111 840,129 840,147 858,147 858,129 858,111 858,93 858,75 858,57 858,39 876,39 876,57 876,75 876,93 876,111 876,129 894,129 894,111 894,93 912,93 912,111 912,129 912,147 930,147 930,129 930,111 930,93 930,75 930,57 930,39 948,39 948,57 948,75 948,93 948,111 948,129 948,147 966,147 984,147 1002,147 1020,147 1038,147 1056,147 1074,147 1092,147"/><rect x="-4.3" y="-4.3" width="8.7" height="8.7" rx="2.8"/>
+<g opacity="0.51"><animateMotion dur="34.188s" begin="-0.924s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 30,129 30,111 30,93 30,75 30,57 30,39 48,39 66,39 84,39 102,39 102,57 102,75 102,93 102,111 120,111 120,93 120,75 120,57 120,39 138,39 138,57 138,75 138,93 138,111 138,129 138,147 156,147 156,129 156,111 156,93 156,75 174,75 174,93 174,111 192,111 192,93 192,75 210,75 210,93 210,111 210,129 210,147 228,147 228,129 228,111 228,93 228,75 228,57 228,39 246,39 246,57 246,75 246,93 246,111 264,111 264,93 282,93 282,111 300,111 300,93 300,75 300,57 300,39 318,39 336,39 336,57 354,57 372,57 372,75 372,93 372,111 372,129 372,147 390,147 390,129 390,111 390,93 390,75 390,57 390,39 408,39 408,57 408,75 426,75 426,93 426,111 426,129 444,129 444,111 444,93 444,75 444,57 444,39 462,39 480,39 498,39 516,39 534,39 552,39 552,57 552,75 552,93 552,111 552,129 552,147 570,147 570,129 570,111 570,93 570,75 570,57 570,39 588,39 588,57 588,75 588,93 588,111 588,129 588,147 606,147 606,129 606,111 606,93 606,75 606,57 606,39 624,39 624,57 624,75 624,93 624,111 624,129 624,147 642,147 642,129 642,111 642,93 642,75 642,57 642,39 660,39 678,39 696,39 696,57 696,75 696,93 696,111 696,129 696,147 714,147 714,129 714,111 714,93 714,75 714,57 714,39 732,39 732,57 732,75 750,75 750,93 768,93 786,93 786,75 804,75 822,75 822,93 822,111 822,129 822,147 840,147 840,129 840,111 840,93 840,75 840,57 840,39 858,39 858,57 858,75 858,93 858,111 858,129 876,129 876,111 876,93 894,93 894,111 894,129 894,147 912,147 912,129 912,111 912,93 912,75 912,57 912,39 930,39 930,57 930,75 930,93 930,111 930,129 930,147 948,147 948,129 948,111 948,93 948,75 948,57 948,39 966,39 984,39 1002,39 1020,39 1038,39 1056,39 1074,39 1092,39"/><rect x="-4.3" y="-4.3" width="8.7" height="8.7" rx="2.8"/>
 </g>
-<g opacity="0.61"><animateMotion dur="33.264s" begin="-1.078s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 48,147 48,129 48,111 48,93 48,75 48,57 48,39 66,39 84,39 102,39 120,39 120,57 120,75 120,93 120,111 138,111 138,93 138,75 138,57 138,39 156,39 156,57 156,75 156,93 156,111 156,129 156,147 174,147 174,129 174,111 174,93 174,75 192,75 192,93 192,111 210,111 210,93 210,75 228,75 228,93 228,111 228,129 228,147 246,147 246,129 246,111 246,93 246,75 246,57 246,39 264,39 264,57 264,75 264,93 264,111 282,111 282,93 300,93 300,111 318,111 318,93 318,75 318,57 318,39 336,39 354,39 354,57 372,57 390,57 390,75 390,93 390,111 390,129 390,147 408,147 408,129 408,111 408,93 408,75 408,57 408,39 426,39 426,57 426,75 444,75 444,93 444,111 444,129 462,129 462,111 462,93 462,75 462,57 462,39 480,39 498,39 516,39 534,39 552,39 570,39 570,57 570,75 570,93 570,111 570,129 570,147 588,147 588,129 588,111 588,93 588,75 588,57 588,39 606,39 606,57 606,75 606,93 606,111 606,129 606,147 624,147 624,129 624,111 624,93 624,75 624,57 624,39 642,39 642,57 642,75 642,93 642,111 642,129 642,147 660,147 660,129 660,111 660,93 660,75 660,57 660,39 678,39 696,39 714,39 714,57 714,75 714,93 714,111 714,129 714,147 732,147 732,129 732,111 732,93 732,75 732,57 732,39 750,39 750,57 750,75 768,75 768,93 786,93 804,93 804,75 822,75 840,75 840,93 840,111 840,129 840,147 858,147 858,129 858,111 858,93 858,75 858,57 858,39 876,39 876,57 876,75 876,93 876,111 876,129 894,129 894,111 894,93 912,93 912,111 912,129 912,147 930,147 930,129 930,111 930,93 930,75 930,57 930,39 948,39 948,57 948,75 948,93 948,111 948,129 948,147 966,147 984,147 1002,147 1020,147 1038,147 1056,147 1074,147 1092,147"/><rect x="-5.2" y="-5.2" width="10.4" height="10.4" rx="3.4"/>
+<g opacity="0.61"><animateMotion dur="34.188s" begin="-1.078s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 30,129 30,111 30,93 30,75 30,57 30,39 48,39 66,39 84,39 102,39 102,57 102,75 102,93 102,111 120,111 120,93 120,75 120,57 120,39 138,39 138,57 138,75 138,93 138,111 138,129 138,147 156,147 156,129 156,111 156,93 156,75 174,75 174,93 174,111 192,111 192,93 192,75 210,75 210,93 210,111 210,129 210,147 228,147 228,129 228,111 228,93 228,75 228,57 228,39 246,39 246,57 246,75 246,93 246,111 264,111 264,93 282,93 282,111 300,111 300,93 300,75 300,57 300,39 318,39 336,39 336,57 354,57 372,57 372,75 372,93 372,111 372,129 372,147 390,147 390,129 390,111 390,93 390,75 390,57 390,39 408,39 408,57 408,75 426,75 426,93 426,111 426,129 444,129 444,111 444,93 444,75 444,57 444,39 462,39 480,39 498,39 516,39 534,39 552,39 552,57 552,75 552,93 552,111 552,129 552,147 570,147 570,129 570,111 570,93 570,75 570,57 570,39 588,39 588,57 588,75 588,93 588,111 588,129 588,147 606,147 606,129 606,111 606,93 606,75 606,57 606,39 624,39 624,57 624,75 624,93 624,111 624,129 624,147 642,147 642,129 642,111 642,93 642,75 642,57 642,39 660,39 678,39 696,39 696,57 696,75 696,93 696,111 696,129 696,147 714,147 714,129 714,111 714,93 714,75 714,57 714,39 732,39 732,57 732,75 750,75 750,93 768,93 786,93 786,75 804,75 822,75 822,93 822,111 822,129 822,147 840,147 840,129 840,111 840,93 840,75 840,57 840,39 858,39 858,57 858,75 858,93 858,111 858,129 876,129 876,111 876,93 894,93 894,111 894,129 894,147 912,147 912,129 912,111 912,93 912,75 912,57 912,39 930,39 930,57 930,75 930,93 930,111 930,129 930,147 948,147 948,129 948,111 948,93 948,75 948,57 948,39 966,39 984,39 1002,39 1020,39 1038,39 1056,39 1074,39 1092,39"/><rect x="-5.2" y="-5.2" width="10.4" height="10.4" rx="3.4"/>
 </g>
-<g opacity="0.71"><animateMotion dur="33.264s" begin="-1.232s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 48,147 48,129 48,111 48,93 48,75 48,57 48,39 66,39 84,39 102,39 120,39 120,57 120,75 120,93 120,111 138,111 138,93 138,75 138,57 138,39 156,39 156,57 156,75 156,93 156,111 156,129 156,147 174,147 174,129 174,111 174,93 174,75 192,75 192,93 192,111 210,111 210,93 210,75 228,75 228,93 228,111 228,129 228,147 246,147 246,129 246,111 246,93 246,75 246,57 246,39 264,39 264,57 264,75 264,93 264,111 282,111 282,93 300,93 300,111 318,111 318,93 318,75 318,57 318,39 336,39 354,39 354,57 372,57 390,57 390,75 390,93 390,111 390,129 390,147 408,147 408,129 408,111 408,93 408,75 408,57 408,39 426,39 426,57 426,75 444,75 444,93 444,111 444,129 462,129 462,111 462,93 462,75 462,57 462,39 480,39 498,39 516,39 534,39 552,39 570,39 570,57 570,75 570,93 570,111 570,129 570,147 588,147 588,129 588,111 588,93 588,75 588,57 588,39 606,39 606,57 606,75 606,93 606,111 606,129 606,147 624,147 624,129 624,111 624,93 624,75 624,57 624,39 642,39 642,57 642,75 642,93 642,111 642,129 642,147 660,147 660,129 660,111 660,93 660,75 660,57 660,39 678,39 696,39 714,39 714,57 714,75 714,93 714,111 714,129 714,147 732,147 732,129 732,111 732,93 732,75 732,57 732,39 750,39 750,57 750,75 768,75 768,93 786,93 804,93 804,75 822,75 840,75 840,93 840,111 840,129 840,147 858,147 858,129 858,111 858,93 858,75 858,57 858,39 876,39 876,57 876,75 876,93 876,111 876,129 894,129 894,111 894,93 912,93 912,111 912,129 912,147 930,147 930,129 930,111 930,93 930,75 930,57 930,39 948,39 948,57 948,75 948,93 948,111 948,129 948,147 966,147 984,147 1002,147 1020,147 1038,147 1056,147 1074,147 1092,147"/><rect x="-6.0" y="-6.0" width="12.1" height="12.1" rx="3.9"/>
+<g opacity="0.71"><animateMotion dur="34.188s" begin="-1.232s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 30,129 30,111 30,93 30,75 30,57 30,39 48,39 66,39 84,39 102,39 102,57 102,75 102,93 102,111 120,111 120,93 120,75 120,57 120,39 138,39 138,57 138,75 138,93 138,111 138,129 138,147 156,147 156,129 156,111 156,93 156,75 174,75 174,93 174,111 192,111 192,93 192,75 210,75 210,93 210,111 210,129 210,147 228,147 228,129 228,111 228,93 228,75 228,57 228,39 246,39 246,57 246,75 246,93 246,111 264,111 264,93 282,93 282,111 300,111 300,93 300,75 300,57 300,39 318,39 336,39 336,57 354,57 372,57 372,75 372,93 372,111 372,129 372,147 390,147 390,129 390,111 390,93 390,75 390,57 390,39 408,39 408,57 408,75 426,75 426,93 426,111 426,129 444,129 444,111 444,93 444,75 444,57 444,39 462,39 480,39 498,39 516,39 534,39 552,39 552,57 552,75 552,93 552,111 552,129 552,147 570,147 570,129 570,111 570,93 570,75 570,57 570,39 588,39 588,57 588,75 588,93 588,111 588,129 588,147 606,147 606,129 606,111 606,93 606,75 606,57 606,39 624,39 624,57 624,75 624,93 624,111 624,129 624,147 642,147 642,129 642,111 642,93 642,75 642,57 642,39 660,39 678,39 696,39 696,57 696,75 696,93 696,111 696,129 696,147 714,147 714,129 714,111 714,93 714,75 714,57 714,39 732,39 732,57 732,75 750,75 750,93 768,93 786,93 786,75 804,75 822,75 822,93 822,111 822,129 822,147 840,147 840,129 840,111 840,93 840,75 840,57 840,39 858,39 858,57 858,75 858,93 858,111 858,129 876,129 876,111 876,93 894,93 894,111 894,129 894,147 912,147 912,129 912,111 912,93 912,75 912,57 912,39 930,39 930,57 930,75 930,93 930,111 930,129 930,147 948,147 948,129 948,111 948,93 948,75 948,57 948,39 966,39 984,39 1002,39 1020,39 1038,39 1056,39 1074,39 1092,39"/><rect x="-6.0" y="-6.0" width="12.1" height="12.1" rx="3.9"/>
 </g>
-<g opacity="0.80"><animateMotion dur="33.264s" begin="-1.386s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 48,147 48,129 48,111 48,93 48,75 48,57 48,39 66,39 84,39 102,39 120,39 120,57 120,75 120,93 120,111 138,111 138,93 138,75 138,57 138,39 156,39 156,57 156,75 156,93 156,111 156,129 156,147 174,147 174,129 174,111 174,93 174,75 192,75 192,93 192,111 210,111 210,93 210,75 228,75 228,93 228,111 228,129 228,147 246,147 246,129 246,111 246,93 246,75 246,57 246,39 264,39 264,57 264,75 264,93 264,111 282,111 282,93 300,93 300,111 318,111 318,93 318,75 318,57 318,39 336,39 354,39 354,57 372,57 390,57 390,75 390,93 390,111 390,129 390,147 408,147 408,129 408,111 408,93 408,75 408,57 408,39 426,39 426,57 426,75 444,75 444,93 444,111 444,129 462,129 462,111 462,93 462,75 462,57 462,39 480,39 498,39 516,39 534,39 552,39 570,39 570,57 570,75 570,93 570,111 570,129 570,147 588,147 588,129 588,111 588,93 588,75 588,57 588,39 606,39 606,57 606,75 606,93 606,111 606,129 606,147 624,147 624,129 624,111 624,93 624,75 624,57 624,39 642,39 642,57 642,75 642,93 642,111 642,129 642,147 660,147 660,129 660,111 660,93 660,75 660,57 660,39 678,39 696,39 714,39 714,57 714,75 714,93 714,111 714,129 714,147 732,147 732,129 732,111 732,93 732,75 732,57 732,39 750,39 750,57 750,75 768,75 768,93 786,93 804,93 804,75 822,75 840,75 840,93 840,111 840,129 840,147 858,147 858,129 858,111 858,93 858,75 858,57 858,39 876,39 876,57 876,75 876,93 876,111 876,129 894,129 894,111 894,93 912,93 912,111 912,129 912,147 930,147 930,129 930,111 930,93 930,75 930,57 930,39 948,39 948,57 948,75 948,93 948,111 948,129 948,147 966,147 984,147 1002,147 1020,147 1038,147 1056,147 1074,147 1092,147"/><rect x="-6.9" y="-6.9" width="13.8" height="13.8" rx="4.5"/>
+<g opacity="0.80"><animateMotion dur="34.188s" begin="-1.386s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 30,129 30,111 30,93 30,75 30,57 30,39 48,39 66,39 84,39 102,39 102,57 102,75 102,93 102,111 120,111 120,93 120,75 120,57 120,39 138,39 138,57 138,75 138,93 138,111 138,129 138,147 156,147 156,129 156,111 156,93 156,75 174,75 174,93 174,111 192,111 192,93 192,75 210,75 210,93 210,111 210,129 210,147 228,147 228,129 228,111 228,93 228,75 228,57 228,39 246,39 246,57 246,75 246,93 246,111 264,111 264,93 282,93 282,111 300,111 300,93 300,75 300,57 300,39 318,39 336,39 336,57 354,57 372,57 372,75 372,93 372,111 372,129 372,147 390,147 390,129 390,111 390,93 390,75 390,57 390,39 408,39 408,57 408,75 426,75 426,93 426,111 426,129 444,129 444,111 444,93 444,75 444,57 444,39 462,39 480,39 498,39 516,39 534,39 552,39 552,57 552,75 552,93 552,111 552,129 552,147 570,147 570,129 570,111 570,93 570,75 570,57 570,39 588,39 588,57 588,75 588,93 588,111 588,129 588,147 606,147 606,129 606,111 606,93 606,75 606,57 606,39 624,39 624,57 624,75 624,93 624,111 624,129 624,147 642,147 642,129 642,111 642,93 642,75 642,57 642,39 660,39 678,39 696,39 696,57 696,75 696,93 696,111 696,129 696,147 714,147 714,129 714,111 714,93 714,75 714,57 714,39 732,39 732,57 732,75 750,75 750,93 768,93 786,93 786,75 804,75 822,75 822,93 822,111 822,129 822,147 840,147 840,129 840,111 840,93 840,75 840,57 840,39 858,39 858,57 858,75 858,93 858,111 858,129 876,129 876,111 876,93 894,93 894,111 894,129 894,147 912,147 912,129 912,111 912,93 912,75 912,57 912,39 930,39 930,57 930,75 930,93 930,111 930,129 930,147 948,147 948,129 948,111 948,93 948,75 948,57 948,39 966,39 984,39 1002,39 1020,39 1038,39 1056,39 1074,39 1092,39"/><rect x="-6.9" y="-6.9" width="13.8" height="13.8" rx="4.5"/>
 </g>
-<g opacity="0.90"><animateMotion dur="33.264s" begin="-1.540s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 48,147 48,129 48,111 48,93 48,75 48,57 48,39 66,39 84,39 102,39 120,39 120,57 120,75 120,93 120,111 138,111 138,93 138,75 138,57 138,39 156,39 156,57 156,75 156,93 156,111 156,129 156,147 174,147 174,129 174,111 174,93 174,75 192,75 192,93 192,111 210,111 210,93 210,75 228,75 228,93 228,111 228,129 228,147 246,147 246,129 246,111 246,93 246,75 246,57 246,39 264,39 264,57 264,75 264,93 264,111 282,111 282,93 300,93 300,111 318,111 318,93 318,75 318,57 318,39 336,39 354,39 354,57 372,57 390,57 390,75 390,93 390,111 390,129 390,147 408,147 408,129 408,111 408,93 408,75 408,57 408,39 426,39 426,57 426,75 444,75 444,93 444,111 444,129 462,129 462,111 462,93 462,75 462,57 462,39 480,39 498,39 516,39 534,39 552,39 570,39 570,57 570,75 570,93 570,111 570,129 570,147 588,147 588,129 588,111 588,93 588,75 588,57 588,39 606,39 606,57 606,75 606,93 606,111 606,129 606,147 624,147 624,129 624,111 624,93 624,75 624,57 624,39 642,39 642,57 642,75 642,93 642,111 642,129 642,147 660,147 660,129 660,111 660,93 660,75 660,57 660,39 678,39 696,39 714,39 714,57 714,75 714,93 714,111 714,129 714,147 732,147 732,129 732,111 732,93 732,75 732,57 732,39 750,39 750,57 750,75 768,75 768,93 786,93 804,93 804,75 822,75 840,75 840,93 840,111 840,129 840,147 858,147 858,129 858,111 858,93 858,75 858,57 858,39 876,39 876,57 876,75 876,93 876,111 876,129 894,129 894,111 894,93 912,93 912,111 912,129 912,147 930,147 930,129 930,111 930,93 930,75 930,57 930,39 948,39 948,57 948,75 948,93 948,111 948,129 948,147 966,147 984,147 1002,147 1020,147 1038,147 1056,147 1074,147 1092,147"/><rect x="-7.8" y="-7.8" width="15.5" height="15.5" rx="5.0"/>
+<g opacity="0.90"><animateMotion dur="34.188s" begin="-1.540s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 30,129 30,111 30,93 30,75 30,57 30,39 48,39 66,39 84,39 102,39 102,57 102,75 102,93 102,111 120,111 120,93 120,75 120,57 120,39 138,39 138,57 138,75 138,93 138,111 138,129 138,147 156,147 156,129 156,111 156,93 156,75 174,75 174,93 174,111 192,111 192,93 192,75 210,75 210,93 210,111 210,129 210,147 228,147 228,129 228,111 228,93 228,75 228,57 228,39 246,39 246,57 246,75 246,93 246,111 264,111 264,93 282,93 282,111 300,111 300,93 300,75 300,57 300,39 318,39 336,39 336,57 354,57 372,57 372,75 372,93 372,111 372,129 372,147 390,147 390,129 390,111 390,93 390,75 390,57 390,39 408,39 408,57 408,75 426,75 426,93 426,111 426,129 444,129 444,111 444,93 444,75 444,57 444,39 462,39 480,39 498,39 516,39 534,39 552,39 552,57 552,75 552,93 552,111 552,129 552,147 570,147 570,129 570,111 570,93 570,75 570,57 570,39 588,39 588,57 588,75 588,93 588,111 588,129 588,147 606,147 606,129 606,111 606,93 606,75 606,57 606,39 624,39 624,57 624,75 624,93 624,111 624,129 624,147 642,147 642,129 642,111 642,93 642,75 642,57 642,39 660,39 678,39 696,39 696,57 696,75 696,93 696,111 696,129 696,147 714,147 714,129 714,111 714,93 714,75 714,57 714,39 732,39 732,57 732,75 750,75 750,93 768,93 786,93 786,75 804,75 822,75 822,93 822,111 822,129 822,147 840,147 840,129 840,111 840,93 840,75 840,57 840,39 858,39 858,57 858,75 858,93 858,111 858,129 876,129 876,111 876,93 894,93 894,111 894,129 894,147 912,147 912,129 912,111 912,93 912,75 912,57 912,39 930,39 930,57 930,75 930,93 930,111 930,129 930,147 948,147 948,129 948,111 948,93 948,75 948,57 948,39 966,39 984,39 1002,39 1020,39 1038,39 1056,39 1074,39 1092,39"/><rect x="-7.8" y="-7.8" width="15.5" height="15.5" rx="5.0"/>
 </g>
-<g opacity="1.00"><animateMotion dur="33.264s" begin="-1.694s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 48,147 48,129 48,111 48,93 48,75 48,57 48,39 66,39 84,39 102,39 120,39 120,57 120,75 120,93 120,111 138,111 138,93 138,75 138,57 138,39 156,39 156,57 156,75 156,93 156,111 156,129 156,147 174,147 174,129 174,111 174,93 174,75 192,75 192,93 192,111 210,111 210,93 210,75 228,75 228,93 228,111 228,129 228,147 246,147 246,129 246,111 246,93 246,75 246,57 246,39 264,39 264,57 264,75 264,93 264,111 282,111 282,93 300,93 300,111 318,111 318,93 318,75 318,57 318,39 336,39 354,39 354,57 372,57 390,57 390,75 390,93 390,111 390,129 390,147 408,147 408,129 408,111 408,93 408,75 408,57 408,39 426,39 426,57 426,75 444,75 444,93 444,111 444,129 462,129 462,111 462,93 462,75 462,57 462,39 480,39 498,39 516,39 534,39 552,39 570,39 570,57 570,75 570,93 570,111 570,129 570,147 588,147 588,129 588,111 588,93 588,75 588,57 588,39 606,39 606,57 606,75 606,93 606,111 606,129 606,147 624,147 624,129 624,111 624,93 624,75 624,57 624,39 642,39 642,57 642,75 642,93 642,111 642,129 642,147 660,147 660,129 660,111 660,93 660,75 660,57 660,39 678,39 696,39 714,39 714,57 714,75 714,93 714,111 714,129 714,147 732,147 732,129 732,111 732,93 732,75 732,57 732,39 750,39 750,57 750,75 768,75 768,93 786,93 804,93 804,75 822,75 840,75 840,93 840,111 840,129 840,147 858,147 858,129 858,111 858,93 858,75 858,57 858,39 876,39 876,57 876,75 876,93 876,111 876,129 894,129 894,111 894,93 912,93 912,111 912,129 912,147 930,147 930,129 930,111 930,93 930,75 930,57 930,39 948,39 948,57 948,75 948,93 948,111 948,129 948,147 966,147 984,147 1002,147 1020,147 1038,147 1056,147 1074,147 1092,147"/><rect x="-8.6" y="-8.6" width="17.2" height="17.2" rx="5.6"/>
+<g opacity="1.00"><animateMotion dur="34.188s" begin="-1.694s" repeatCount="indefinite" rotate="auto" path="M-24,147 -6,147 12,147 30,147 30,129 30,111 30,93 30,75 30,57 30,39 48,39 66,39 84,39 102,39 102,57 102,75 102,93 102,111 120,111 120,93 120,75 120,57 120,39 138,39 138,57 138,75 138,93 138,111 138,129 138,147 156,147 156,129 156,111 156,93 156,75 174,75 174,93 174,111 192,111 192,93 192,75 210,75 210,93 210,111 210,129 210,147 228,147 228,129 228,111 228,93 228,75 228,57 228,39 246,39 246,57 246,75 246,93 246,111 264,111 264,93 282,93 282,111 300,111 300,93 300,75 300,57 300,39 318,39 336,39 336,57 354,57 372,57 372,75 372,93 372,111 372,129 372,147 390,147 390,129 390,111 390,93 390,75 390,57 390,39 408,39 408,57 408,75 426,75 426,93 426,111 426,129 444,129 444,111 444,93 444,75 444,57 444,39 462,39 480,39 498,39 516,39 534,39 552,39 552,57 552,75 552,93 552,111 552,129 552,147 570,147 570,129 570,111 570,93 570,75 570,57 570,39 588,39 588,57 588,75 588,93 588,111 588,129 588,147 606,147 606,129 606,111 606,93 606,75 606,57 606,39 624,39 624,57 624,75 624,93 624,111 624,129 624,147 642,147 642,129 642,111 642,93 642,75 642,57 642,39 660,39 678,39 696,39 696,57 696,75 696,93 696,111 696,129 696,147 714,147 714,129 714,111 714,93 714,75 714,57 714,39 732,39 732,57 732,75 750,75 750,93 768,93 786,93 786,75 804,75 822,75 822,93 822,111 822,129 822,147 840,147 840,129 840,111 840,93 840,75 840,57 840,39 858,39 858,57 858,75 858,93 858,111 858,129 876,129 876,111 876,93 894,93 894,111 894,129 894,147 912,147 912,129 912,111 912,93 912,75 912,57 912,39 930,39 930,57 930,75 930,93 930,111 930,129 930,147 948,147 948,129 948,111 948,93 948,75 948,57 948,39 966,39 984,39 1002,39 1020,39 1038,39 1056,39 1074,39 1092,39"/><rect x="-8.6" y="-8.6" width="17.2" height="17.2" rx="5.6"/>
 <circle cx="3" cy="-3.5" r="1.7" fill="white"/><circle cx="3" cy="3.5" r="1.7" fill="white"/>
 </g>
 </g>
-<text x="6" y="186" fill="#c2b9ac" font-size="16">14 Dec 2025 – 19 Dec 2026</text>
+<text x="6" y="186" fill="#c2b9ac" font-size="16">21 Dec 2025 – 20 Dec 2026</text>
 <rect x="629" y="173" width="14" height="14" rx="3" fill="#2a3138"/><text x="650" y="186" fill="#c2b9ac" font-size="16">0</text>
 <rect x="679" y="173" width="14" height="14" rx="3" fill="#50615f"/><text x="700" y="186" fill="#c2b9ac" font-size="16">1+</text>
 <rect x="740" y="173" width="14" height="14" rx="3" fill="#798f8d"/><text x="761" y="186" fill="#c2b9ac" font-size="16">5+</text>
