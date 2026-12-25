@@ -1,6 +1,7 @@
 """Offline checks. Run python -B -m unittest discover -s scripts."""
 from datetime import date, timedelta
 import unittest
+from pathlib import Path
 import xml.etree.ElementTree as ET
 
 from activity import Calendar, Day, from_snapshot, metrics, render, route
@@ -69,5 +70,47 @@ class ActivityTests(unittest.TestCase):
             self.assertEqual(paper.get("fill"), "#171c22" if "-dark" in name else "#fbf5eb")
             self.assertEqual(paper.get("width"), root.get("width"))
             self.assertEqual(paper.get("height"), root.get("height"))
+            for old in ("Contributions", "Active days", "Longest streak", "Last 30 days"):
+                self.assertNotIn(old, content)
+            line = root.find('.//{*}g[@class="trend"]')
             if name.startswith("stats"):
-                self.assertIn("Contributions 74", content)
+                self.assertIsNotNone(line)
+                self.assertEqual(line.findall(".//{*}text"), [])
+                self.assertNotIn("<tspan", content)
+                self.assertIn("30-day trend", content)
+                width = int(root.get("width"))
+                points = line.find('{*}path[@stroke]').get("d")[1:].split()
+                self.assertEqual(len(points), 30)
+                xs = [float(pt.split(",")[0]) for pt in points]
+                self.assertGreater(xs[-1] - xs[0], width * .9)
+                self.assertTrue(all(x < y for x, y in zip(xs, xs[1:])))
+            else:
+                self.assertIsNone(line)
+
+    def test_trend_is_recent_and_can_be_flat(self):
+        # A spike 31 days ago should not affect the 30-day scale.
+        counts = [9000] + [0]*29 + [1]
+        for recent in (counts, [0]*31):
+            days = self.days[:-31] + [Day(d.date, n) for d, n in zip(self.days[-31:], recent)]
+            for name, content in render(days).items():
+                if not name.startswith("stats"):
+                    continue
+                group = ET.fromstring(content).find('.//{*}g[@class="trend"]')
+                path = group.find('{*}path[@stroke]').get("d")
+                points = [tuple(map(float, pt.split(","))) for pt in path[1:].split()]
+                marker = group.find("{*}circle")
+                self.assertEqual(points[-1], (float(marker.get("cx")), float(marker.get("cy"))))
+                self.assertEqual(len({y for _, y in points[:-1]}), 1)
+                if recent[-1]:
+                    self.assertGreater(points[0][1] - points[-1][1], 40)
+                else:
+                    self.assertEqual(points[0][1], points[-1][1])
+
+    def test_readme_uses_one_source_per_theme(self):
+        readme = Path(__file__).resolve().parents[1].joinpath("README.md").read_text("utf-8")
+        picture = readme.split("<picture>", 1)[1].split("</picture>", 1)[0]
+        self.assertEqual(picture.count("<source "), 2)
+        for scheme, filename in (("dark", "stats-dark.svg"), ("light", "stats.svg")):
+            self.assertIn(f'media="(prefers-color-scheme: {scheme})" srcset="./profile/{filename}', picture)
+        self.assertIn('src="./profile/stats.svg', picture)
+        self.assertNotIn("最长连续活跃天数", readme)

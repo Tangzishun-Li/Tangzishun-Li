@@ -135,45 +135,28 @@ def svg(height, title, body, width=960):
             "\n".join(body) + "\n</g>\n</svg>\n")
 
 
-def summary(days, p, small):
-    values = metrics(days)
-    labels = ("Contributions", "Active days", "Longest streak", "Last 30 days")
-    body = [
-        f'<defs><linearGradient id="wash" x2="0" y2="1">'
+def trend(days, p, width, small):
+    """The same 30 daily samples as before, with no metric tiles or heading."""
+    counts = [day.count for day in days[-30:]]
+    peak = max(1, max(counts))
+    edge, top, baseline = (12, 10, 53) if small else (32, 16, 68)
+    end = width - edge
+    points = [(edge + (end-edge)*i/max(1, len(counts)-1),
+               baseline - (baseline-top)*count/peak)
+              for i, count in enumerate(counts)]
+    path = "M" + " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
+    return [
+        '<defs><linearGradient id="wash" x2="0" y2="1">'
         f'<stop stop-color="{p.accent}" stop-opacity=".24"/>'
         f'<stop offset="1" stop-color="{p.accent}" stop-opacity=".015"/>'
-        '</linearGradient></defs>'
-    ]
-    positions = [(12, 0), (259, 0), (474, 0), (705, 0)]
-    if small:
-        positions = [(12, 0), (258, 0), (12, 103), (258, 103)]
-    for (x, y), value, label in zip(positions, values, labels):
-        body.append(f'<g transform="translate(0 {y})">')
-        body.append(f'<text x="{x}" y="29" font-size="20" fill="{p.muted}">{label}</text>')
-        suffix = "day" if value == 1 else "days"
-        unit = (f'<tspan font-size="22" fill="{p.muted}"> {suffix}</tspan>'
-                if label == "Longest streak" else "")
-        color = p.accent if label == "Last 30 days" else p.ink
-        size = 58 if value < 10000 else 45
-        body.append(f'<text x="{x-1}" y="86" font-family="Times New Roman, Georgia, serif" '
-                    f'font-size="{size}" fill="{color}">{value:,}{unit}</text>')
-        body.append('</g>')
-    if small:
-        body.append('<g transform="translate(-447 103)">')
-    points = [d.count for d in days[-30:]]
-    x = 823 if values[-1] < 1000 else 864
-    pts = [(x + (948-x)*i/29, 85 - 59*v/max(1, max(points))) for i, v in enumerate(points)]
-    line = "M" + " ".join(f"{a:.1f},{b:.1f}" for a, b in pts)
-    body.extend([
-        f'<path d="{line} V90 H{x} Z" fill="url(#wash)"/>',
-        f'<path d="{line}" stroke="{p.accent}" fill="none" stroke-width="2.5" '
+        '</linearGradient></defs>',
+        '<g class="trend">',
+        f'<path d="{path} V{baseline+6} H{edge} Z" fill="url(#wash)"/>',
+        f'<path d="{path}" stroke="{p.accent}" fill="none" stroke-width="2.6" '
         'stroke-linecap="round" stroke-linejoin="round"/>',
-        f'<circle cx="948" cy="{pts[-1][1]:.1f}" r="4" fill="{p.accent}"/>',
-    ])
-    description = ", ".join(f"{label} {v:,}" for label, v in zip(labels, values))
-    if small:
-        body.append('</g>')
-    return description, body
+        f'<circle cx="{end}" cy="{points[-1][1]:.1f}" r="4" fill="{p.accent}"/>',
+        '</g>',
+    ]
 
 
 def route(days):
@@ -201,7 +184,7 @@ def route(days):
     return path + [(x+i, y) for i in range(1, 9)]
 
 
-def snake(days, p, small=False):
+def snake(days, p, small=False, responsive=False):
     path = route(days)
     visits = {xy: i for i, xy in enumerate(path)}
     step = .154
@@ -217,11 +200,21 @@ def snake(days, p, small=False):
         '@keyframes eat{0%,10%{opacity:0}16%,99.9%{opacity:1}}'
         '@media(prefers-reduced-motion:reduce){.snake{display:none}.dot{animation:none}}</style>',
     ]
+    if responsive:
+        # Leave GitHub's <picture> responsible only for the color scheme.
+        # Use the embedded SVG viewport for compact labels, even in a sidebar.
+        body.append('<style>@media(max-width:600px){'
+                    '.month,.dates{font-size:25px}.alternate{display:none}'
+                    '.legend{transform-origin:950px 184px;transform:scale(1.42)}'
+                    '.trend path[stroke]{stroke-width:4px}.trend circle{r:6px}'
+                    '}</style>')
     for i, day in enumerate(days):
         x, y = divmod(i, 7)
         cx, cy = left + pitch*x, top + pitch*y
         if day.date.day == 1 and x < cols-1 and (not small or day.date.month % 2):
-            body.append(f'<text x="{cx-6}" y="{top-22}" fill="{p.muted}" font-size="{caption}">'
+            cls = "month" if day.date.month % 2 else "month alternate"
+            attr = f' class="{cls}"' if responsive else ""
+            body.append(f'<text{attr} x="{cx-6}" y="{top-22}" fill="{p.muted}" font-size="{caption}">'
                         f'{day.date:%b}</text>')
         base = f'<rect x="{cx-7}" y="{cy-7}" width="14" height="14" rx="3"'
         body.append(f'{base} fill="{p.cells[0]}"/>')
@@ -248,33 +241,33 @@ def snake(days, p, small=False):
     body.append('</g>')
     span = f"{days[0].date:%d %b %Y} – {days[-1].date:%d %b %Y}"
     bottom = 207 if small else 186
-    body.append(f'<text x="6" y="{bottom}" fill="{p.muted}" font-size="{caption}">{span}</text>')
+    attr = ' class="dates"' if responsive else ""
+    body.append(f'<text{attr} x="6" y="{bottom}" fill="{p.muted}" font-size="{caption}">{span}</text>')
+    if responsive:
+        body.append('<g class="legend">')
     legend = (518, 583, 658, 733, 835) if small else (629, 679, 740, 807, 886)
     box = 21 if small else 14
     for x, color, label in zip(legend, p.cells, ("0", "1+", "5+", "20+", "100+")):
         body.append(f'<rect x="{x}" y="{bottom-box+1}" width="{box}" height="{box}" rx="3" fill="{color}"/>'
                     f'<text x="{x+box+7}" y="{bottom}" fill="{p.muted}" font-size="{caption}">{label}</text>')
+    if responsive:
+        body.append("</g>")
     return span, body
 
 
 def artwork(days, p, *, small=False, standalone=False):
-    # The browser's OS theme and GitHub's selected theme can disagree.
-    # Draw the paper too, so labels have the same contrast on either page.
-    span, grid = snake(days, p, small)
+    span, grid = snake(days, p, small, responsive=not small and not standalone)
     title = f"Tangzishun-Li · GitHub · {span}"
-    width, height = (536, 352) if small else (1000, 330)
+    width, height = (536, 196) if small else (1000, 292)
     if standalone:
         height = 228
     body = [f'<rect width="{width}" height="{height}" rx="14" fill="{p.paper}"/>']
-    if not standalone:
-        description, stats = summary(days, p, small)
-        title += f" · {description}"
-        dx, y = (12, 215) if small else (20, 114)
-        body.extend([f'<g transform="translate({dx} 8)">', *stats, '</g>',
-                     f'<path d="M{dx+10} {y}H{width-dx-10}" stroke="{p.cells[1]}" opacity=".56"/>'])
-    transform = "translate(12 226) scale(.533333)" if small else "translate(20 126)"
     if standalone:
         transform = "translate(20 15)"
+    else:
+        title += " · 近 30 天走势与年度贡献热力图 / 30-day trend and yearly contribution heatmap"
+        body.extend(trend(days, p, width, small))
+        transform = "translate(12 71) scale(.533333)" if small else "translate(20 88)"
     body.extend([f'<g transform="{transform}">', *grid, '</g>'])
     return svg(height, title, body, width)
 
