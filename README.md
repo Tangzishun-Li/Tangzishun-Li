@@ -23,4 +23,4 @@
 
 **[LyricsMTMR](https://github.com/Tangzishun-Li/LyricsMTMR)**　<sub>macOS · Swift</sub><br>听歌时低头看一眼，歌词正在 MacBook 的 Touch Bar 上逐字亮起。
 
-**[星轨书签](https://github.com/Tangzishun-Li/Orbitab)**　<sub>Web · JavaScript</sub><br>把浏览器的新标签页变成书签架，常用的链接排在前面，离线也能翻。
+**[墨案](https://github.com/Tangzishun-Li/Orbitab)**　<sub>Edge / Chrome · JavaScript · <a href="https://github.com/Tangzishun-Li/Orbitab/releases/latest">下载扩展</a></sub><br>新标签页里，书签浮在黑白樱花上。按下 `/`，就能找回前几天收藏的那篇文章。
