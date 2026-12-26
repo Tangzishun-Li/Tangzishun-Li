@@ -1,14 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="536" height="196" viewBox="0 0 536 196" role="img" aria-labelledby="title">
-<title id="title">Tangzishun-Li · GitHub · 21 Dec 2025 – 25 Dec 2026 · 近 30 天走势与年度贡献热力图 / 30-day trend and yearly contribution heatmap</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="352" viewBox="0 0 536 352" role="img" aria-labelledby="title">
+<title id="title">Tangzishun-Li · GitHub · 21 Dec 2025 – 26 Dec 2026 · Contributions 6,690, Active days 130, Longest streak 17, Last 30 days 940</title>
 <g font-family="Arial, Helvetica, sans-serif">
-<rect width="536" height="196" rx="14" fill="#fbf5eb"/>
+<rect width="536" height="352" rx="14" fill="#fbf5eb"/>
+<g transform="translate(12 8)">
 <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#b83c25" stop-opacity=".24"/><stop offset="1" stop-color="#b83c25" stop-opacity=".015"/></linearGradient></defs>
-<g class="trend">
-<path d="M12.0,52.3 29.7,49.8 47.3,53.0 65.0,53.0 82.6,53.0 100.3,53.0 117.9,52.5 135.6,52.3 153.2,53.0 170.9,53.0 188.6,52.3 206.2,52.8 223.9,52.8 241.5,53.0 259.2,52.8 276.8,52.8 294.5,50.3 312.1,49.1 329.8,45.7 347.4,35.6 365.1,10.0 382.8,21.0 400.4,52.8 418.1,27.8 435.7,23.7 453.4,52.8 471.0,49.6 488.7,40.6 506.3,37.7 524.0,40.0 V59 H12 Z" fill="url(#wash)"/>
-<path d="M12.0,52.3 29.7,49.8 47.3,53.0 65.0,53.0 82.6,53.0 100.3,53.0 117.9,52.5 135.6,52.3 153.2,53.0 170.9,53.0 188.6,52.3 206.2,52.8 223.9,52.8 241.5,53.0 259.2,52.8 276.8,52.8 294.5,50.3 312.1,49.1 329.8,45.7 347.4,35.6 365.1,10.0 382.8,21.0 400.4,52.8 418.1,27.8 435.7,23.7 453.4,52.8 471.0,49.6 488.7,40.6 506.3,37.7 524.0,40.0" stroke="#b83c25" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="524" cy="40.0" r="4" fill="#b83c25"/>
+<g transform="translate(0 0)">
+<text x="12" y="29" font-size="20" fill="#655d52">Contributions</text>
+<text x="11" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#292723">6,690</text>
 </g>
-<g transform="translate(12 71) scale(.533333)">
+<g transform="translate(0 0)">
+<text x="258" y="29" font-size="20" fill="#655d52">Active days</text>
+<text x="257" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#292723">130</text>
+</g>
+<g transform="translate(0 103)">
+<text x="12" y="29" font-size="20" fill="#655d52">Longest streak</text>
+<text x="11" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#292723">17<tspan font-size="22" fill="#655d52"> days</tspan></text>
+</g>
+<g transform="translate(0 103)">
+<text x="258" y="29" font-size="20" fill="#655d52">Last 30 days</text>
+<text x="257" y="86" font-family="Times New Roman, Georgia, serif" font-size="58" fill="#b83c25">940</text>
+</g>
+<g transform="translate(-447 103)">
+<path d="M823.0,80.6 827.3,85.0 831.6,85.0 835.9,85.0 840.2,85.0 844.6,84.4 848.9,84.1 853.2,85.0 857.5,85.0 861.8,84.1 866.1,84.7 870.4,84.7 874.7,85.0 879.0,84.7 883.3,84.7 887.7,81.2 892.0,79.7 896.3,75.0 900.6,61.1 904.9,26.0 909.2,41.1 913.5,84.7 917.8,50.5 922.1,44.8 926.4,84.7 930.8,80.3 935.1,68.1 939.4,64.0 943.7,67.1 948.0,80.0 V90 H823 Z" fill="url(#wash)"/>
+<path d="M823.0,80.6 827.3,85.0 831.6,85.0 835.9,85.0 840.2,85.0 844.6,84.4 848.9,84.1 853.2,85.0 857.5,85.0 861.8,84.1 866.1,84.7 870.4,84.7 874.7,85.0 879.0,84.7 883.3,84.7 887.7,81.2 892.0,79.7 896.3,75.0 900.6,61.1 904.9,26.0 909.2,41.1 913.5,84.7 917.8,50.5 922.1,44.8 926.4,84.7 930.8,80.3 935.1,68.1 939.4,64.0 943.7,67.1 948.0,80.0" stroke="#b83c25" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="948" cy="80.0" r="4" fill="#b83c25"/>
+</g>
+</g>
+<path d="M22 215H514" stroke="#b7bdb6" opacity=".56"/>
+<g transform="translate(12 226) scale(.533333)">
 <style>.dot{animation:eat 34.188s linear infinite}@keyframes eat{0%,10%{opacity:0}16%,99.9%{opacity:1}}@media(prefers-reduced-motion:reduce){.snake{display:none}.dot{animation:none}}</style>
 <rect x="5" y="41" width="14" height="14" rx="3" fill="#eae3d8"/>
 <rect x="5" y="59" width="14" height="14" rx="3" fill="#eae3d8"/>
@@ -515,6 +534,8 @@
 <rect x="941" y="113" width="14" height="14" rx="3" fill="#4a5e5d" class="dot" style="animation-delay:30.646s"><title>2026-12-24 · 67</title></rect>
 <rect x="941" y="131" width="14" height="14" rx="3" fill="#eae3d8"/>
 <rect x="941" y="131" width="14" height="14" rx="3" fill="#4a5e5d" class="dot" style="animation-delay:30.492s"><title>2026-12-25 · 57</title></rect>
+<rect x="941" y="149" width="14" height="14" rx="3" fill="#eae3d8"/>
+<rect x="941" y="149" width="14" height="14" rx="3" fill="#80908a" class="dot" style="animation-delay:30.338s"><title>2026-12-26 · 16</title></rect>
 <g class="snake" fill="#b83c25">
 <g opacity="0.51"><animateMotion dur="34.188s" begin="-0.924s" repeatCount="indefinite" rotate="auto" path="M-24,156 -6,156 12,156 30,156 30,138 30,120 30,102 30,84 30,66 30,48 48,48 66,48 84,48 102,48 102,66 102,84 102,102 102,120 120,120 120,102 120,84 120,66 120,48 138,48 138,66 138,84 138,102 138,120 138,138 138,156 156,156 156,138 156,120 156,102 156,84 174,84 174,102 174,120 192,120 192,102 192,84 210,84 210,102 210,120 210,138 210,156 228,156 228,138 228,120 228,102 228,84 228,66 228,48 246,48 246,66 246,84 246,102 246,120 264,120 264,102 282,102 282,120 300,120 300,102 300,84 300,66 300,48 318,48 336,48 336,66 354,66 372,66 372,84 372,102 372,120 372,138 372,156 390,156 390,138 390,120 390,102 390,84 390,66 390,48 408,48 408,66 408,84 426,84 426,102 426,120 426,138 444,138 444,120 444,102 444,84 444,66 444,48 462,48 480,48 498,48 516,48 534,48 552,48 552,66 552,84 552,102 552,120 552,138 552,156 570,156 570,138 570,120 570,102 570,84 570,66 570,48 588,48 588,66 588,84 588,102 588,120 588,138 588,156 606,156 606,138 606,120 606,102 606,84 606,66 606,48 624,48 624,66 624,84 624,102 624,120 624,138 624,156 642,156 642,138 642,120 642,102 642,84 642,66 642,48 660,48 678,48 696,48 696,66 696,84 696,102 696,120 696,138 696,156 714,156 714,138 714,120 714,102 714,84 714,66 714,48 732,48 732,66 732,84 750,84 750,102 768,102 786,102 786,84 804,84 822,84 822,102 822,120 822,138 822,156 840,156 840,138 840,120 840,102 840,84 840,66 840,48 858,48 858,66 858,84 858,102 858,120 858,138 876,138 876,120 876,102 894,102 894,120 894,138 894,156 912,156 912,138 912,120 912,102 912,84 912,66 912,48 930,48 930,66 930,84 930,102 930,120 930,138 930,156 948,156 948,138 948,120 948,102 948,84 948,66 948,48 966,48 984,48 1002,48 1020,48 1038,48 1056,48 1074,48 1092,48"/><rect x="-4.3" y="-4.3" width="8.7" height="8.7" rx="2.8"/>
 </g>
@@ -530,7 +551,7 @@
 <circle cx="3" cy="-3.5" r="1.7" fill="white"/><circle cx="3" cy="3.5" r="1.7" fill="white"/>
 </g>
 </g>
-<text x="6" y="207" fill="#655d52" font-size="27">21 Dec 2025 – 25 Dec 2026</text>
+<text x="6" y="207" fill="#655d52" font-size="27">21 Dec 2025 – 26 Dec 2026</text>
 <rect x="518" y="187" width="21" height="21" rx="3" fill="#eae3d8"/><text x="546" y="207" fill="#655d52" font-size="27">0</text>
 <rect x="583" y="187" width="21" height="21" rx="3" fill="#b7bdb6"/><text x="611" y="207" fill="#655d52" font-size="27">1+</text>
 <rect x="658" y="187" width="21" height="21" rx="3" fill="#80908a"/><text x="686" y="207" fill="#655d52" font-size="27">5+</text>
