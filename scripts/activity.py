@@ -128,7 +128,8 @@ def intensity(n):
 
 
 def svg(height, title, body, width=960):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+    return ('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+            f'width="{width}" height="{height}" '
             f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">\n'
             f'<title id="title">{title}</title>\n'
             '<g font-family="Arial, Helvetica, sans-serif">\n' +
@@ -136,27 +137,35 @@ def svg(height, title, body, width=960):
 
 
 def trend(days, p, width, small):
-    """The same 30 daily samples as before, with no metric tiles or heading."""
+    """One point per day. Keep a linear scale and mark the latest day."""
     counts = [day.count for day in days[-30:]]
     peak = max(1, max(counts))
-    edge, top, baseline = (12, 10, 53) if small else (32, 16, 68)
+    edge, top, baseline = (14, 12, 54) if small else (32, 21, 75)
     end = width - edge
     points = [(edge + (end-edge)*i/max(1, len(counts)-1),
                baseline - (baseline-top)*count/peak)
               for i, count in enumerate(counts)]
     path = "M" + " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
-    return [
+    body = [
         '<defs><linearGradient id="wash" x2="0" y2="1">'
-        f'<stop stop-color="{p.accent}" stop-opacity=".24"/>'
-        f'<stop offset="1" stop-color="{p.accent}" stop-opacity=".015"/>'
+        f'<stop stop-color="{p.accent}" stop-opacity=".28"/>'
+        f'<stop offset="1" stop-color="{p.accent}" stop-opacity="0"/>'
         '</linearGradient></defs>',
         '<g class="trend">',
-        f'<path d="{path} V{baseline+6} H{edge} Z" fill="url(#wash)"/>',
-        f'<path d="{path}" stroke="{p.accent}" fill="none" stroke-width="2.6" '
+        f'<path d="{path} V{baseline+10} H{edge} Z" fill="url(#wash)"/>',
+        f'<path d="{path}" stroke="{p.accent}" fill="none" stroke-width="2.5" '
         'stroke-linecap="round" stroke-linejoin="round"/>',
-        f'<circle cx="{end}" cy="{points[-1][1]:.1f}" r="4" fill="{p.accent}"/>',
-        '</g>',
+        f'<g class="samples" fill="{p.paper}" stroke="{p.accent}" stroke-width="1.6">',
     ]
+    for x, y in points[:-1]:
+        body.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{1.9 if small else 2.6}"/>')
+    body.extend([
+        '</g>',
+        f'<circle class="latest" cx="{end}" cy="{points[-1][1]:.1f}" r="4.6" '
+        f'fill="{p.accent}" stroke="{p.accent}" stroke-opacity=".18" stroke-width="8"/>',
+        '</g>',
+    ])
+    return body
 
 
 def route(days):
@@ -184,7 +193,7 @@ def route(days):
     return path + [(x+i, y) for i in range(1, 9)]
 
 
-def snake(days, p, small=False, responsive=False):
+def snake(days, p, small=False):
     path = route(days)
     visits = {xy: i for i, xy in enumerate(path)}
     step = .154
@@ -193,28 +202,36 @@ def snake(days, p, small=False, responsive=False):
     cols = (len(days) + 6) // 7
     pitch = min(18, 936 // (cols-1))
     left = (960 - (cols-1)*pitch) // 2
-    top = 48 if small else 39
-    caption = 27 if small else 16
+    top = 39
+    # Start restoring each day as soon as the tail passes, regardless of route length.
+    tail = 6
+    hidden = 100 * tail * step / duration
+    restored = 100 * (tail + 8) * step / duration
+    track = "M" + " ".join(f"{left+x*pitch},{top+y*pitch}" for x, y in path)
+    # Use the SVG viewport for small screens. GitHub chooses the image by theme.
+    compact = ('.month,.dates{font-size:30px}.alternate,.full{display:none}'
+               '.compact{display:inline}.legend{transform:translate(388px,189px) scale(1.78)}')
+    if not small:
+        compact = ('@media(max-width:600px){' + compact +
+                   '.trend path[stroke]{stroke-width:4px}.samples{stroke-width:2px}'
+                   '.samples circle{r:3.6px}.latest{r:6px;stroke-width:11px}}')
     body = [
-        f'<style>.dot{{animation:eat {duration:.3f}s linear infinite}}'
-        '@keyframes eat{0%,10%{opacity:0}16%,99.9%{opacity:1}}'
-        '@media(prefers-reduced-motion:reduce){.snake{display:none}.dot{animation:none}}</style>',
+        f'<defs><path id="track" d="{track}"/>'
+        f'<clipPath id="grid"><rect x="{left-10}" y="{top-10}" '
+        f'width="{(cols-1)*pitch+20}" height="{6*pitch+20}"/></clipPath></defs>',
+        '<style>.compact{display:none}'
+        f'.dot{{animation:eat {duration:.3f}s linear infinite}}'
+        f'@keyframes eat{{0%,{hidden:.2f}%{{opacity:0}}{restored:.2f}%,100%{{opacity:1}}}}'
+        '@media(prefers-reduced-motion:reduce){.snake{display:none}.dot{animation:none}}'
+        + compact + '</style>',
     ]
-    if responsive:
-        # Leave GitHub's <picture> responsible only for the color scheme.
-        # Use the embedded SVG viewport for compact labels, even in a sidebar.
-        body.append('<style>@media(max-width:600px){'
-                    '.month,.dates{font-size:25px}.alternate{display:none}'
-                    '.legend{transform-origin:950px 184px;transform:scale(1.42)}'
-                    '.trend path[stroke]{stroke-width:4px}.trend circle{r:6px}'
-                    '}</style>')
     for i, day in enumerate(days):
         x, y = divmod(i, 7)
         cx, cy = left + pitch*x, top + pitch*y
-        if day.date.day == 1 and x < cols-1 and (not small or day.date.month % 2):
+        if day.date.day == 1 and x < cols-1:
             cls = "month" if day.date.month % 2 else "month alternate"
-            attr = f' class="{cls}"' if responsive else ""
-            body.append(f'<text{attr} x="{cx-6}" y="{top-22}" fill="{p.muted}" font-size="{caption}">'
+            body.append(f'<text class="{cls}" x="{min(cx-7, 900)}" y="15" '
+                        f'fill="{p.muted}" font-size="17">'
                         f'{day.date:%b}</text>')
         base = f'<rect x="{cx-7}" y="{cy-7}" width="14" height="14" rx="3"'
         body.append(f'{base} fill="{p.cells[0]}"/>')
@@ -226,48 +243,45 @@ def snake(days, p, small=False, responsive=False):
 
     # The head and each tail segment follow the same path one step apart.
     # The path runs beyond both edges so the loop seam is off the grid.
-    track = "M" + " ".join(f"{left+x*pitch},{top+y*pitch}" for x, y in path)
-    body.append(f'<g class="snake" fill="{p.accent}">')
-    for i in reversed(range(6)):
+    body.append(f'<g class="snake" fill="{p.accent}" clip-path="url(#grid)">')
+    for i in reversed(range(tail)):
         r = 8.6 - i*.85
         body.append(f'<g opacity="{1-i*.098:.2f}"><animateMotion dur="{duration:.3f}s" '
-                    f'begin="{i*step-offset:.3f}s" repeatCount="indefinite" rotate="auto" '
-                    f'path="{track}"/><rect x="{-r:.1f}" y="{-r:.1f}" width="{2*r:.1f}" '
+                    f'begin="{i*step-offset:.3f}s" repeatCount="indefinite" rotate="auto">'
+                    '<mpath xlink:href="#track"/></animateMotion>'
+                    f'<rect x="{-r:.1f}" y="{-r:.1f}" width="{2*r:.1f}" '
                     f'height="{2*r:.1f}" rx="{r*.65:.1f}"/>')
         if not i:
-            body.append('<circle cx="3" cy="-3.5" r="1.7" fill="white"/>'
-                        '<circle cx="3" cy="3.5" r="1.7" fill="white"/>')
+            body.append(f'<circle cx="3" cy="-3.5" r="1.9" fill="{p.paper}"/>'
+                        f'<circle cx="3" cy="3.5" r="1.9" fill="{p.paper}"/>')
         body.append('</g>')
     body.append('</g>')
     span = f"{days[0].date:%d %b %Y} – {days[-1].date:%d %b %Y}"
-    bottom = 207 if small else 186
-    attr = ' class="dates"' if responsive else ""
-    body.append(f'<text{attr} x="6" y="{bottom}" fill="{p.muted}" font-size="{caption}">{span}</text>')
-    if responsive:
-        body.append('<g class="legend">')
-    legend = (518, 583, 658, 733, 835) if small else (629, 679, 740, 807, 886)
-    box = 21 if small else 14
-    for x, color, label in zip(legend, p.cells, ("0", "1+", "5+", "20+", "100+")):
-        body.append(f'<rect x="{x}" y="{bottom-box+1}" width="{box}" height="{box}" rx="3" fill="{color}"/>'
-                    f'<text x="{x+box+7}" y="{bottom}" fill="{p.muted}" font-size="{caption}">{label}</text>')
-    if responsive:
-        body.append("</g>")
+    body.append(f'<g font-size="17" fill="{p.muted}">')
+    for cls, fmt in (("full", "%Y.%m.%d"), ("compact", "%Y.%m")):
+        dates = f"{days[0].date:{fmt}} – {days[-1].date:{fmt}}"
+        body.append(f'<text class="dates {cls}" x="{left-7}" y="189">{dates}</text>')
+    body.append('<g class="legend" transform="translate(636 189)">')
+    for x, color, label in zip((0, 53, 117, 181, 257), p.cells, ("0", "1+", "5+", "20+", "100+")):
+        body.append(f'<rect x="{x}" y="-14" width="15" height="15" rx="3" fill="{color}"/>'
+                    f'<text x="{x+22}" y="0">{label}</text>')
+    body.append("</g></g>")
     return span, body
 
 
 def artwork(days, p, *, small=False, standalone=False):
-    span, grid = snake(days, p, small, responsive=not small and not standalone)
+    span, grid = snake(days, p, small)
     title = f"Tangzishun-Li · GitHub · {span}"
-    width, height = (536, 196) if small else (1000, 292)
+    width, height = (536, 196) if small else (1000, 314)
     if standalone:
-        height = 228
+        height = 236
     body = [f'<rect width="{width}" height="{height}" rx="14" fill="{p.paper}"/>']
     if standalone:
-        transform = "translate(20 15)"
+        transform = "translate(20 25)"
     else:
         title += " · 近 30 天走势与年度贡献热力图 / 30-day trend and yearly contribution heatmap"
         body.extend(trend(days, p, width, small))
-        transform = "translate(12 71) scale(.533333)" if small else "translate(20 88)"
+        transform = "translate(12 77) scale(.533333)" if small else "translate(20 104)"
     body.extend([f'<g transform="{transform}">', *grid, '</g>'])
     return svg(height, title, body, width)
 

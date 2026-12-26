@@ -1,5 +1,6 @@
 """Offline checks. Run python -B -m unittest discover -s scripts."""
 from datetime import date, timedelta
+import re
 import unittest
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -105,6 +106,53 @@ class ActivityTests(unittest.TestCase):
                     self.assertGreater(points[0][1] - points[-1][1], 40)
                 else:
                     self.assertEqual(points[0][1], points[-1][1])
+
+    def test_daily_markers_and_compact_dates(self):
+        for name, content in render(self.days).items():
+            root = ET.fromstring(content)
+            for cls, fmt in (("full", "%Y.%m.%d"), ("compact", "%Y.%m")):
+                span = root.find(f'.//{{*}}text[@class="dates {cls}"]')
+                self.assertEqual(span.text, f"{self.start:{fmt}} – {self.today:{fmt}}")
+            if not name.startswith("stats"):
+                continue
+            trend = root.find('.//{*}g[@class="trend"]')
+            samples = trend.find('{*}path[@stroke]').get("d")[1:].split()
+            points = [(float(x), float(y)) for x, y in (s.split(",") for s in samples)]
+            circles = trend.findall('.//{*}circle')
+            self.assertEqual([(float(c.get("cx")), float(c.get("cy"))) for c in circles], points)
+            self.assertEqual(circles[-1].get("class"), "latest")
+            self.assertEqual(len(circles), 30)
+
+    def test_snake_timing_is_independent_of_route_length(self):
+        # Cover both the shortest path and a busy year with a partial 54th week.
+        for counts in ([0]*364 + [1], [1]*372):
+            days = [Day(self.start + timedelta(days=i), n) for i, n in enumerate(counts)]
+            content = render(days)["stats-dark.svg"]
+            root = ET.fromstring(content)
+            track = root.find('.//{*}path[@id="track"]').get("d")[1:].split()
+            self.assertEqual(len(track), len(route(days)))
+            motion = root.findall(".//{*}animateMotion")
+            for part in motion:
+                ref = part.find("{*}mpath").get("{http://www.w3.org/1999/xlink}href")
+                self.assertEqual(ref, "#track")
+            duration = float(motion[0].get("dur").rstrip("s"))
+            step = duration / (len(track)-1)
+            times = re.search(r"@keyframes eat\{0%,([\d.]+)%\{opacity:0\}([\d.]+)%", content)
+            hidden, restored = (float(n)*duration/100 for n in times.groups())
+            self.assertAlmostEqual(hidden, len(motion)*step, delta=.005)
+            self.assertAlmostEqual(restored, (len(motion)+8)*step, delta=.005)
+
+    def test_published_cards_stay_in_sync(self):
+        # An older external publisher once brought the four metric tiles back.
+        # Check the checked-in files without requiring a network call or fresh dates.
+        profile = Path(__file__).resolve().parents[1] / "profile"
+        for filename in render(self.days):
+            root = ET.parse(profile / filename)
+            self.assertEqual(len(root.findall(".//{*}animateMotion")), 6)
+            trend = root.find('.//{*}g[@class="trend"]')
+            self.assertEqual(trend is not None, filename.startswith("stats"))
+            for text in root.findall(".//{*}text"):
+                self.assertNotIn(text.text, ("Contributions", "Active days", "Longest streak", "Last 30 days"))
 
     def test_readme_uses_one_source_per_theme(self):
         readme = Path(__file__).resolve().parents[1].joinpath("README.md").read_text("utf-8")
