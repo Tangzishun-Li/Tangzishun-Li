@@ -155,10 +155,24 @@ class ActivityTests(unittest.TestCase):
                 self.assertNotIn(text.text, ("Contributions", "Active days", "Longest streak", "Last 30 days"))
 
     def test_readme_uses_one_source_per_theme(self):
-        readme = Path(__file__).resolve().parents[1].joinpath("README.md").read_text("utf-8")
-        picture = readme.split("<picture>", 1)[1].split("</picture>", 1)[0]
-        self.assertEqual(picture.count("<source "), 2)
-        for scheme, filename in (("dark", "stats-dark.svg"), ("light", "stats.svg")):
-            self.assertIn(f'media="(prefers-color-scheme: {scheme})" srcset="./profile/{filename}', picture)
-        self.assertIn('src="./profile/stats.svg', picture)
+        root = Path(__file__).resolve().parents[1]
+        readme = (root / "README.md").read_text("utf-8")
+        pictures = re.findall(r"<picture>(.*?)</picture>", readme, re.S)
+        self.assertEqual(len(pictures), 3)
+        for picture, (night, day) in zip(pictures, (
+            ("./assets/litz-macao-night.jpg", "./assets/litz-macao-v2.jpg"),
+            ("./profile/stats-dark.svg", "./profile/stats.svg"),
+            ("/screenshots/night.jpg", "/screenshots/grid.jpg"),
+        )):
+            self.assertEqual(picture.count("<source "), 2)
+            for scheme, suffix in (("dark", night), ("light", day)):
+                prefix = f'media="(prefers-color-scheme: {scheme})" srcset="'
+                self.assertIn(prefix, picture)
+                src = picture.split(prefix, 1)[1].split('"', 1)[0]
+                path = src.partition("?")[0]
+                self.assertTrue(path.endswith(suffix), src)
+                if suffix.startswith("./"):
+                    self.assertTrue((root / path).is_file())
+                if scheme == "light":
+                    self.assertIn(f'src="{src}"', picture)
         self.assertNotIn("最长连续活跃天数", readme)
