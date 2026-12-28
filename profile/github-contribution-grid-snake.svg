@@ -514,7 +514,7 @@
 <rect x="941" y="32" width="14" height="14" rx="3" fill="#eae3d8"/>
 <rect x="941" y="32" width="14" height="14" rx="3" fill="#233330" class="dot" style="animation-delay:31.262s"><title>2026-12-27 · 147</title></rect>
 <rect x="941" y="50" width="14" height="14" rx="3" fill="#eae3d8"/>
-<rect x="941" y="50" width="14" height="14" rx="3" fill="#4a5e5d" class="dot" style="animation-delay:31.416s"><title>2026-12-28 · 46</title></rect>
+<rect x="941" y="50" width="14" height="14" rx="3" fill="#4a5e5d" class="dot" style="animation-delay:31.416s"><title>2026-12-28 · 47</title></rect>
 <g class="snake" fill="#b83c25" clip-path="url(#grid)">
 <g opacity="0.51"><animateMotion dur="34.342s" begin="-0.924s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#track"/></animateMotion><rect x="-4.3" y="-4.3" width="8.7" height="8.7" rx="2.8"/>
 </g>
