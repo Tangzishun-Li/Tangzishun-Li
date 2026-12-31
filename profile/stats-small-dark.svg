@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="536" height="196" viewBox="0 0 536 196" role="img" aria-labelledby="title">
-<title id="title">Tangzishun-Li · GitHub · 28 Dec 2025 – 30 Dec 2026 · 近 30 天走势与年度贡献热力图 / 30-day trend and yearly contribution heatmap</title>
+<title id="title">Tangzishun-Li · GitHub · 28 Dec 2025 – 31 Dec 2026 · 近 30 天走势与年度贡献热力图 / 30-day trend and yearly contribution heatmap</title>
 <g font-family="Arial, Helvetica, sans-serif">
 <rect width="536" height="196" rx="14" fill="#171c22"/>
 <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#ff8666" stop-opacity=".28"/><stop offset="1" stop-color="#ff8666" stop-opacity="0"/></linearGradient></defs>
 <g class="trend">
-<path d="M14.0,54.0 31.5,53.6 49.0,53.3 66.6,54.0 84.1,54.0 101.6,53.3 119.1,53.8 136.6,53.8 154.1,54.0 171.7,53.8 189.2,53.8 206.7,51.4 224.2,50.3 241.7,47.0 259.2,37.4 276.8,12.9 294.3,23.4 311.8,53.8 329.3,29.9 346.8,26.0 364.3,53.8 381.9,50.7 399.4,42.0 416.9,39.3 434.4,41.5 451.9,12.0 469.4,21.8 487.0,35.8 504.5,38.5 522.0,54.0 V64 H14 Z" fill="url(#wash)"/>
-<path d="M14.0,54.0 31.5,53.6 49.0,53.3 66.6,54.0 84.1,54.0 101.6,53.3 119.1,53.8 136.6,53.8 154.1,54.0 171.7,53.8 189.2,53.8 206.7,51.4 224.2,50.3 241.7,47.0 259.2,37.4 276.8,12.9 294.3,23.4 311.8,53.8 329.3,29.9 346.8,26.0 364.3,53.8 381.9,50.7 399.4,42.0 416.9,39.3 434.4,41.5 451.9,12.0 469.4,21.8 487.0,35.8 504.5,38.5 522.0,54.0" stroke="#ff8666" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.0,53.6 31.5,53.3 49.0,54.0 66.6,54.0 84.1,53.3 101.6,53.8 119.1,53.8 136.6,54.0 154.1,53.8 171.7,53.8 189.2,51.4 206.7,50.3 224.2,47.0 241.7,37.4 259.2,12.9 276.8,23.4 294.3,53.8 311.8,29.9 329.3,26.0 346.8,53.8 364.3,50.7 381.9,42.0 399.4,39.3 416.9,41.5 434.4,12.0 451.9,21.8 469.4,35.8 487.0,38.5 504.5,54.0 522.0,54.0 V64 H14 Z" fill="url(#wash)"/>
+<path d="M14.0,53.6 31.5,53.3 49.0,54.0 66.6,54.0 84.1,53.3 101.6,53.8 119.1,53.8 136.6,54.0 154.1,53.8 171.7,53.8 189.2,51.4 206.7,50.3 224.2,47.0 241.7,37.4 259.2,12.9 276.8,23.4 294.3,53.8 311.8,29.9 329.3,26.0 346.8,53.8 364.3,50.7 381.9,42.0 399.4,39.3 416.9,41.5 434.4,12.0 451.9,21.8 469.4,35.8 487.0,38.5 504.5,54.0 522.0,54.0" stroke="#ff8666" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="samples" fill="#171c22" stroke="#ff8666" stroke-width="1.6">
-<circle cx="14.0" cy="54.0" r="1.9"/>
-<circle cx="31.5" cy="53.6" r="1.9"/>
-<circle cx="49.0" cy="53.3" r="1.9"/>
+<circle cx="14.0" cy="53.6" r="1.9"/>
+<circle cx="31.5" cy="53.3" r="1.9"/>
+<circle cx="49.0" cy="54.0" r="1.9"/>
 <circle cx="66.6" cy="54.0" r="1.9"/>
-<circle cx="84.1" cy="54.0" r="1.9"/>
-<circle cx="101.6" cy="53.3" r="1.9"/>
+<circle cx="84.1" cy="53.3" r="1.9"/>
+<circle cx="101.6" cy="53.8" r="1.9"/>
 <circle cx="119.1" cy="53.8" r="1.9"/>
-<circle cx="136.6" cy="53.8" r="1.9"/>
-<circle cx="154.1" cy="54.0" r="1.9"/>
+<circle cx="136.6" cy="54.0" r="1.9"/>
+<circle cx="154.1" cy="53.8" r="1.9"/>
 <circle cx="171.7" cy="53.8" r="1.9"/>
-<circle cx="189.2" cy="53.8" r="1.9"/>
-<circle cx="206.7" cy="51.4" r="1.9"/>
-<circle cx="224.2" cy="50.3" r="1.9"/>
-<circle cx="241.7" cy="47.0" r="1.9"/>
-<circle cx="259.2" cy="37.4" r="1.9"/>
-<circle cx="276.8" cy="12.9" r="1.9"/>
-<circle cx="294.3" cy="23.4" r="1.9"/>
-<circle cx="311.8" cy="53.8" r="1.9"/>
-<circle cx="329.3" cy="29.9" r="1.9"/>
-<circle cx="346.8" cy="26.0" r="1.9"/>
-<circle cx="364.3" cy="53.8" r="1.9"/>
-<circle cx="381.9" cy="50.7" r="1.9"/>
-<circle cx="399.4" cy="42.0" r="1.9"/>
-<circle cx="416.9" cy="39.3" r="1.9"/>
-<circle cx="434.4" cy="41.5" r="1.9"/>
-<circle cx="451.9" cy="12.0" r="1.9"/>
-<circle cx="469.4" cy="21.8" r="1.9"/>
-<circle cx="487.0" cy="35.8" r="1.9"/>
-<circle cx="504.5" cy="38.5" r="1.9"/>
+<circle cx="189.2" cy="51.4" r="1.9"/>
+<circle cx="206.7" cy="50.3" r="1.9"/>
+<circle cx="224.2" cy="47.0" r="1.9"/>
+<circle cx="241.7" cy="37.4" r="1.9"/>
+<circle cx="259.2" cy="12.9" r="1.9"/>
+<circle cx="276.8" cy="23.4" r="1.9"/>
+<circle cx="294.3" cy="53.8" r="1.9"/>
+<circle cx="311.8" cy="29.9" r="1.9"/>
+<circle cx="329.3" cy="26.0" r="1.9"/>
+<circle cx="346.8" cy="53.8" r="1.9"/>
+<circle cx="364.3" cy="50.7" r="1.9"/>
+<circle cx="381.9" cy="42.0" r="1.9"/>
+<circle cx="399.4" cy="39.3" r="1.9"/>
+<circle cx="416.9" cy="41.5" r="1.9"/>
+<circle cx="434.4" cy="12.0" r="1.9"/>
+<circle cx="451.9" cy="21.8" r="1.9"/>
+<circle cx="469.4" cy="35.8" r="1.9"/>
+<circle cx="487.0" cy="38.5" r="1.9"/>
+<circle cx="504.5" cy="54.0" r="1.9"/>
 </g>
 <circle class="latest" cx="522" cy="54.0" r="4.6" fill="#ff8666" stroke="#ff8666" stroke-opacity=".18" stroke-width="8"/>
 </g>
@@ -555,6 +555,7 @@
 <rect x="941" y="68" width="14" height="14" rx="3" fill="#2a3138"/>
 <rect x="941" y="68" width="14" height="14" rx="3" fill="#a7b8b2" class="dot" style="animation-delay:31.570s"><title>2026-12-29 · 71</title></rect>
 <rect x="941" y="86" width="14" height="14" rx="3" fill="#2a3138"/>
+<rect x="941" y="104" width="14" height="14" rx="3" fill="#2a3138"/>
 <g class="snake" fill="#ff8666" clip-path="url(#grid)">
 <g opacity="0.51"><animateMotion dur="34.496s" begin="-0.924s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#track"/></animateMotion><rect x="-4.3" y="-4.3" width="8.7" height="8.7" rx="2.8"/>
 </g>
@@ -571,7 +572,7 @@
 </g>
 </g>
 <g font-size="17" fill="#c2b9ac">
-<text class="dates full" x="5" y="189">2025.12.28 – 2026.12.30</text>
+<text class="dates full" x="5" y="189">2025.12.28 – 2026.12.31</text>
 <text class="dates compact" x="5" y="189">2025.12 – 2026.12</text>
 <g class="legend" transform="translate(636 189)">
 <rect x="0" y="-14" width="15" height="15" rx="3" fill="#2a3138"/><text x="22" y="0">0</text>
